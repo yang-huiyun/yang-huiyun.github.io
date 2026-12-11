@@ -229,9 +229,26 @@
       h += '</ul>';
     });
     h += '</div><div class="contact">';
-    if (s.email) h += '<div><a href="mailto:' + esc(s.email) + '">' + esc(s.email) + '</a></div>';
-    if (s.instagram) h += '<div><a href="https://www.instagram.com/' + esc(s.instagram) + '" target="_blank" rel="noopener">Instagram @' + esc(s.instagram) + '</a></div>';
+    h += contactLinks();
     return h + '</div></div>';
+  }
+
+  // email field may hold several addresses separated by commas
+  function emails() {
+    return String((D.site && D.site.email) || '').split(/[,\s]+/).filter(function (e) { return e.indexOf('@') > 0; });
+  }
+  function contactLinks() {
+    var s = D.site || {}, h = '';
+    emails().forEach(function (e) { h += '<div><a href="mailto:' + esc(e) + '">' + esc(e) + '</a></div>'; });
+    if (s.instagram) h += '<div><a href="https://www.instagram.com/' + esc(s.instagram) + '" target="_blank" rel="noopener">Instagram @' + esc(s.instagram) + '</a></div>';
+    return h;
+  }
+
+  function viewHome() {
+    var s = D.site || {};
+    var h = '<section class="home">';
+    if (s.cover) h += '<a class="home-img" href="#/work"><img src="' + S(s.cover) + '" alt="' + esc(L(s, 'name')) + '"></a>';
+    return h + '</section>';
   }
 
   function notFound() {
@@ -241,9 +258,10 @@
   /* ---------- router ---------- */
 
   function route() {
-    var parts = (location.hash.replace(/^#\/?/, '') || 'work').split('/');
+    var parts = (location.hash.replace(/^#\/?/, '') || 'home').split('/');
     var p = parts[0], html, nav = p;
-    if (p === 'work') {
+    if (p === 'home') { html = viewHome(); nav = ''; }
+    else if (p === 'work') {
       var cat = parts[1] && parts[1] !== 'all' ? parts[1] : '';
       html = viewWorks(cat, parts[2] === 'flow' || parts[1] === 'flow' ? 'flow' : '');
     } else if (p === 'w') { html = viewWork(parts[1]); nav = 'work'; }
