@@ -1,0 +1,438 @@
+[
+  {
+    "id": "asymmetrical-angel",
+    "title": "비대칭 천사",
+    "title_en": "The Asymmetrical Angel",
+    "year": 2026,
+    "type": "group",
+    "venue": "은평청년예술발전소, 서울",
+    "venue_en": "Eunpyeong Youth Art Center, Seoul",
+    "text": "",
+    "text_en": "",
+    "poster": "",
+    "images": []
+  },
+  {
+    "id": "amphibian",
+    "title": "양서류",
+    "title_en": "Amphibian",
+    "year": 2026,
+    "type": "group",
+    "venue": "전시진행중 (E.I.P Seoul), 서울",
+    "venue_en": "Exhibition in Progress (E.I.P Seoul), Seoul",
+    "text": "물과 뭍을 오가며 허파와 피부로 동시에 숨 쉬는 양서류처럼, 그림과 조각이 습기 찬 전시장에서 서로 밀착하고 훼손되며 함께 서식할 가능성을 실험한 2인전. '유일한 나의 것'으로 여겨지는 통증을 신체의 내부와 외부를 뒤섞는 방식으로 펼쳤다.",
+    "text_en": "A two-person exhibition that tested the possibility of drawings and sculptures living together in a damp gallery—clinging to and damaging one another—like amphibians that move between water and land and breathe through both lungs and skin. Pain, often thought of as \"the only thing that is mine,\" was laid out in a way that mixes the inside and outside of the body.",
+    "poster": "img1/002.jpg",
+    "images": [
+      {
+        "src": "img1/002.jpg",
+        "caption": "〈구내염〉, 2025, 종이에 목탄, 가변설치 (9장 각 102×72cm)\n전시진행중 (E.I.P Seoul), 2026년 전시 전경",
+        "caption_en": "Stomatitis, 2025, charcoal on paper, dimensions variable (9 sheets, 102×72cm each)\nInstallation view, Exhibition in Progress (E.I.P Seoul), 2026"
+      },
+      {
+        "src": "img1/005.jpg",
+        "caption": "〈개구리는 개굴개굴 울지 않는다〉, 2026. 전시장 벽 위에 목탄, 가변설치\n전시진행중 (E.I.P Seoul), 2026년 전시 전경",
+        "caption_en": "Frogs Don't Go Ribbit, 2026, charcoal on gallery wall, dimensions variable\nInstallation view, Exhibition in Progress (E.I.P Seoul), 2026"
+      },
+      {
+        "src": "img1/006.jpg",
+        "caption": "〈개구리는 개굴개굴 울지 않는다〉, 2026. 전시장 벽 위에 목탄, 가변설치\n전시진행중 (E.I.P Seoul), 2026년 전시 전경",
+        "caption_en": "Frogs Don't Go Ribbit, 2026, charcoal on gallery wall, dimensions variable\nInstallation view, Exhibition in Progress (E.I.P Seoul), 2026"
+      },
+      {
+        "src": "img1/003.jpg",
+        "caption": "〈구내염〉, 2025, 종이에 목탄, 가변설치 (9장 각 102×72cm)\n전시진행중 (E.I.P Seoul), 2026년 전시 전경",
+        "caption_en": "Stomatitis, 2025, charcoal on paper, dimensions variable (9 sheets, 102×72cm each)\nInstallation view, Exhibition in Progress (E.I.P Seoul), 2026"
+      },
+      {
+        "src": "img1/004.jpg",
+        "caption": "〈구내염〉, 2025, 종이에 목탄, 가변설치 (9장 각 102×72cm)\n전시진행중 (E.I.P Seoul), 2026년 전시 전경",
+        "caption_en": "Stomatitis, 2025, charcoal on paper, dimensions variable (9 sheets, 102×72cm each)\nInstallation view, Exhibition in Progress (E.I.P Seoul), 2026"
+      },
+      {
+        "src": "img1/007.jpg",
+        "caption": "〈개구리는 개굴개굴 울지 않는다〉, 2026. 전시장 벽 위에 목탄, 가변설치\n전시진행중 (E.I.P Seoul), 2026년 전시 전경",
+        "caption_en": "Frogs Don't Go Ribbit, 2026, charcoal on gallery wall, dimensions variable\nInstallation view, Exhibition in Progress (E.I.P Seoul), 2026"
+      },
+      {
+        "src": "img1/008.jpg",
+        "caption": "〈개구리는 개굴개굴 울지 않는다〉, 2026. 전시장 벽 위에 목탄, 가변설치\n전시진행중 (E.I.P Seoul), 2026년 전시 전경",
+        "caption_en": "Frogs Don't Go Ribbit, 2026, charcoal on gallery wall, dimensions variable\nInstallation view, Exhibition in Progress (E.I.P Seoul), 2026"
+      },
+      {
+        "src": "img1/009.jpg",
+        "caption": "〈열린 13분〉, 〈열린 17분〉, 2024. 갱지에 목탄, 2점 각 60×42cm\n전시진행중 (E.I.P Seoul), 2026년 전시 전경",
+        "caption_en": "Open 13 Minutes, Open 17 Minutes, 2024, charcoal on newsprint, 60×42cm each (2 pieces)\nInstallation view, Exhibition in Progress (E.I.P Seoul), 2026"
+      },
+      {
+        "src": "img1/010.jpg",
+        "caption": "〈꾸뻑-꾸뻑〉, 2026, 플라스틱, 지점토, 수성흑연, 포장지, 종이, 파스텔, 지퍼고리, 13×22×15cm\n전시진행중 (E.I.P Seoul), 2026년 전시 전경",
+        "caption_en": "Kkubbeok-Kkubbeok, 2026, plastic, paper clay, water-soluble graphite, wrapping paper, paper, pastel, zipper pull, 13×22×15cm\nInstallation view, Exhibition in Progress (E.I.P Seoul), 2026"
+      },
+      {
+        "src": "img1/011.jpg",
+        "caption": "〈꾸뻑-꾸뻑〉, 2026, 플라스틱, 지점토, 수성흑연, 포장지, 종이, 파스텔, 지퍼고리, 13×22×15cm\n전시진행중 (E.I.P Seoul), 2026년 전시 전경",
+        "caption_en": "Kkubbeok-Kkubbeok, 2026, plastic, paper clay, water-soluble graphite, wrapping paper, paper, pastel, zipper pull, 13×22×15cm\nInstallation view, Exhibition in Progress (E.I.P Seoul), 2026"
+      },
+      {
+        "src": "img1/012.jpg",
+        "caption": "〈검은 그녀의 것1〉, 2025. 종이에 목탄, 50×36cm\n전시진행중 (E.I.P Seoul), 2026년 전시 전경",
+        "caption_en": "Hers, in Black 1, 2025, charcoal on paper, 50×36cm\nInstallation view, Exhibition in Progress (E.I.P Seoul), 2026"
+      }
+    ]
+  },
+  {
+    "id": "para-forming",
+    "title": "파라-포밍",
+    "title_en": "Para-Forming",
+    "year": 2026,
+    "type": "group",
+    "venue": "YPC SPACE, 서울",
+    "venue_en": "YPC SPACE, Seoul",
+    "text": "작가와 매체 사이의 긴장을 살핀 3인전. 목탄, 트레이싱지, 일상의 작은 사물과 구조물을 활용한 드로잉으로 움직임과 공간이 겹쳐지는 장면을 만든다.",
+    "text_en": "A three-person exhibition that examined the tension between artists and their media. Drawings using charcoal, tracing paper, small everyday objects and architectural structures create scenes where movement and space overlap.",
+    "poster": "img1/015.jpg",
+    "images": [
+      {
+        "src": "img1/015.jpg",
+        "caption": "〈발설하는 4시〉, 2024. 트레이싱지에 목탄, 가변설치(총 1,470×46cm)\nYPC SPACE, 2026년 전시 전경",
+        "caption_en": "Four O'Clock, Divulging, 2024, charcoal on tracing paper, dimensions variable (1,470×46cm overall)\nInstallation view, YPC SPACE, 2026"
+      },
+      {
+        "src": "img1/016.jpg",
+        "caption": "〈발설하는 4시〉, 2024. 트레이싱지에 목탄, 가변설치(총 1,470×46cm)\nYPC SPACE, 2026년 전시 전경",
+        "caption_en": "Four O'Clock, Divulging, 2024, charcoal on tracing paper, dimensions variable (1,470×46cm overall)\nInstallation view, YPC SPACE, 2026"
+      },
+      {
+        "src": "img1/017.jpg",
+        "caption": "〈발설하는 4시〉, 2024. 트레이싱지에 목탄, 가변설치(총 1,470×46cm)\nYPC SPACE, 2026년 전시 전경",
+        "caption_en": "Four O'Clock, Divulging, 2024, charcoal on tracing paper, dimensions variable (1,470×46cm overall)\nInstallation view, YPC SPACE, 2026"
+      },
+      {
+        "src": "img1/013.jpg",
+        "caption": "천장 〈발설하는 4시〉, 2024. 트레이싱지에 목탄, 가변설치(총 1,470×46cm)\n벽 〈알고 싶어 하는 것〉, 2026. 전시장 벽에 목탄, 가변설치\nYPC SPACE, 2026년 전시 전경",
+        "caption_en": "Ceiling: Four O'Clock, Divulging, 2024, charcoal on tracing paper, dimensions variable (1,470×46cm overall)\nWall: What Wants to Know, 2026, charcoal on gallery wall, dimensions variable\nInstallation view, YPC SPACE, 2026"
+      },
+      {
+        "src": "img1/014.jpg",
+        "caption": "천장 〈발설하는 4시〉, 2024. 트레이싱지에 목탄, 가변설치(총 1,470×46cm)\n벽 〈알고 싶어 하는 것〉, 2026. 전시장 벽에 목탄, 가변설치\nYPC SPACE, 2026년 전시 전경",
+        "caption_en": "Ceiling: Four O'Clock, Divulging, 2024, charcoal on tracing paper, dimensions variable (1,470×46cm overall)\nWall: What Wants to Know, 2026, charcoal on gallery wall, dimensions variable\nInstallation view, YPC SPACE, 2026"
+      },
+      {
+        "src": "img1/018.jpg",
+        "caption": "〈발설하는 4시〉, 2024. 트레이싱지에 목탄, 가변설치(총 1,470×46cm)\nYPC SPACE, 2026년 전시 전경",
+        "caption_en": "Four O'Clock, Divulging, 2024, charcoal on tracing paper, dimensions variable (1,470×46cm overall)\nInstallation view, YPC SPACE, 2026"
+      },
+      {
+        "src": "img1/019.jpg",
+        "caption": "〈발설하는 4시〉, 2024. 트레이싱지에 목탄, 가변설치(총 1,470×46cm)\nYPC SPACE, 2026년 전시 전경",
+        "caption_en": "Four O'Clock, Divulging, 2024, charcoal on tracing paper, dimensions variable (1,470×46cm overall)\nInstallation view, YPC SPACE, 2026"
+      },
+      {
+        "src": "img1/020.jpg",
+        "caption": "〈알고 싶어 하는 것〉, 2026. 전시장 벽에 목탄, 가변설치\nYPC SPACE, 2026년 전시 전경",
+        "caption_en": "What Wants to Know, 2026, charcoal on gallery wall, dimensions variable\nInstallation view, YPC SPACE, 2026"
+      },
+      {
+        "src": "img1/021.jpg",
+        "caption": "〈알고 싶어 하는 것〉, 2026. 전시장 벽에 목탄, 가변설치\nYPC SPACE, 2026년 전시 전경",
+        "caption_en": "What Wants to Know, 2026, charcoal on gallery wall, dimensions variable\nInstallation view, YPC SPACE, 2026"
+      },
+      {
+        "src": "img1/022.jpg",
+        "caption": "〈알고 싶어 하는 것〉, 2026. 전시장 벽에 목탄, 가변설치\nYPC SPACE, 2026년 전시 전경",
+        "caption_en": "What Wants to Know, 2026, charcoal on gallery wall, dimensions variable\nInstallation view, YPC SPACE, 2026"
+      },
+      {
+        "src": "img1/023.jpg",
+        "caption": "〈냄새가 배기 전에〉, 2026. 색지, 목탄, 낚싯바늘, 녹슨 못, 비즈 반지, 30×21cm\nYPC SPACE, 2026년 전시 전경",
+        "caption_en": "Before the Smell Sets In, 2026, colored paper, charcoal, fishhooks, rusty nails, beaded ring, 30×21cm\nInstallation view, YPC SPACE, 2026"
+      }
+    ]
+  },
+  {
+    "id": "organic-unconscious",
+    "title": "유기적 무의식의 교차점",
+    "title_en": "The Intersection of the Organic Unconscious",
+    "year": 2025,
+    "type": "group",
+    "venue": "예술나루 레지던시, 인천",
+    "venue_en": "Artnaru Residency, Incheon",
+    "text": "인천 갯벌과 신체의 증상을 잇는 감각에서 출발한 대형 목탄 회화 중심으로 구성했다. 이를 분리하고 변형할 수 있는 형태로 만들고, 주변에서 수집한 사물과 결합해 설치했다.",
+    "text_en": "Centered on large charcoal paintings that began from a sensation connecting the tidal flats of Incheon with bodily symptoms. These were made into forms that could be separated and transformed, then installed in combination with objects collected nearby.",
+    "poster": "img1/024.jpg",
+    "images": [
+      {
+        "src": "img1/024.jpg",
+        "caption": "왼쪽 벽 〈개구 제한; 1-배고프면 약을 씹어먹는 아침〉, 2025.\n오른쪽 벽 〈데덴찌 위〉, 〈데덴찌 아래〉, 2025. 110×158cm (2장 각 110×79cm)\n예술나루 레지던시, 2025년 전시전경",
+        "caption_en": "Left wall: Limited Opening; 1 – Mornings I Chew My Pills When Hungry, 2025\nRight wall: Dedenjji, Up and Dedenjji, Down, 2025, 110×158cm (2 sheets, 110×79cm each)\nInstallation view, Artnaru Residency, 2025"
+      },
+      {
+        "src": "img1/027.jpg",
+        "caption": "왼쪽  벽 〈데덴찌 위〉, 〈데덴찌 아래〉, 2025. 110×158cm (2장 각 110×79cm)\n오른쪽 벽 〈구내염〉, 2025. 종이에 목탄, 306×216cm (9장 각 102×72cm)\n예술나루 레지던시, 2025년 전시전경",
+        "caption_en": "Left wall: Dedenjji, Up and Dedenjji, Down, 2025, 110×158cm (2 sheets, 110×79cm each)\nRight wall: Stomatitis, 2025, charcoal on paper, 306×216cm (9 sheets, 102×72cm each)\nInstallation view, Artnaru Residency, 2025"
+      },
+      {
+        "src": "img1/025.jpg",
+        "caption": "〈개구 제한; 1-배고프면 약을 씹어먹는 아침〉, 2025. 나무 판넬, 종이, 목탄, 스티커, 알약 봉지, 안전핀, 갈대, 캔버스, 색지, 플라스틱 잠금장치, 커튼핀, 목탄 가루, 낙엽, 가변 설치\n예술나루 레지던시, 2025년 전시전경",
+        "caption_en": "Limited Opening; 1 – Mornings I Chew My Pills When Hungry, 2025, wood panel, paper, charcoal, stickers, pill packets, safety pins, reeds, canvas, colored paper, plastic latches, curtain pins, charcoal powder, fallen leaves, dimensions variable\nInstallation view, Artnaru Residency, 2025"
+      },
+      {
+        "src": "img1/026.jpg",
+        "caption": "〈개구 제한; 1-배고프면 약을 씹어먹는 아침〉, 2025. 나무 판넬, 종이, 목탄, 스티커, 알약 봉지, 안전핀, 갈대, 캔버스, 색지, 플라스틱 잠금장치, 커튼핀, 목탄 가루, 낙엽, 가변 설치\n예술나루 레지던시, 2025년 전시전경",
+        "caption_en": "Limited Opening; 1 – Mornings I Chew My Pills When Hungry, 2025\nInstallation view, Artnaru Residency, 2025"
+      },
+      {
+        "src": "img1/028.jpg",
+        "caption": "〈개구 제한; 2-묵은 비명〉. 2025. 종이, 목탄, 타일, 퍼티, 흑연, 스테이플러컬러침, 부러진 열쇠, 주운 부품, 가변 설치\n예술나루 레지던시, 2025년 전시전경",
+        "caption_en": "Limited Opening; 2 – Stale Scream, 2025, paper, charcoal, tile, putty, graphite, colored staples, broken key, found parts, dimensions variable\nInstallation view, Artnaru Residency, 2025"
+      },
+      {
+        "src": "img1/029.jpg",
+        "caption": "〈개구 제한; 2-묵은 비명〉. 2025. 종이, 목탄, 타일, 퍼티, 흑연, 스테이플러컬러침, 부러진 열쇠, 주운 부품, 가변 설치\n예술나루 레지던시, 2025년 전시전경",
+        "caption_en": "Limited Opening; 2 – Stale Scream, 2025, paper, charcoal, tile, putty, graphite, colored staples, broken key, found parts, dimensions variable\nInstallation view, Artnaru Residency, 2025"
+      },
+      {
+        "src": "img1/030.jpg",
+        "caption": "〈구내염〉, 2025. 종이에 목탄, 306×216cm (9장 각 102×72cm)\n예술나루 레지던시, 2025년 전시전경",
+        "caption_en": "Stomatitis, 2025, charcoal on paper, 306×216cm (9 sheets, 102×72cm each)\nInstallation view, Artnaru Residency, 2025"
+      },
+      {
+        "src": "img1/031.jpg",
+        "caption": "〈구내염〉, 2025. 종이에 목탄, 306×216cm (9장 각 102×72cm)\n예술나루 레지던시, 2025년 전시전경",
+        "caption_en": "Stomatitis, 2025, charcoal on paper, 306×216cm (9 sheets, 102×72cm each)\nInstallation view, Artnaru Residency, 2025"
+      },
+      {
+        "src": "img1/032.jpg",
+        "caption": "〈개구 제한; 3-더 긁으면 피가 나〉, 2025. 종이, 목탄, 흰색 노끈, 가변 설치\n〈개구 제한; 4-침 땀 안약〉, 2025. 종이, 목탄, 가변 설치\n예술나루 레지던시, 2025년 전시전경",
+        "caption_en": "Limited Opening; 3 – Scratch More and It Bleeds, 2025, paper, charcoal, white twine, dimensions variable\nLimited Opening; 4 – Saliva, Sweat, Eye Drops, 2025, paper, charcoal, dimensions variable\nInstallation view, Artnaru Residency, 2025"
+      },
+      {
+        "src": "img1/033.jpg",
+        "caption": "〈개구 제한; 3-더 긁으면 피가 나〉, 2025. 종이, 목탄, 흰색 노끈, 가변 설치\n〈개구 제한; 4-침 땀 안약〉, 2025. 종이, 목탄, 가변 설치\n예술나루 레지던시, 2025년 전시전경",
+        "caption_en": "Limited Opening; 3 – Scratch More and It Bleeds, 2025, paper, charcoal, white twine, dimensions variable\nLimited Opening; 4 – Saliva, Sweat, Eye Drops, 2025, paper, charcoal, dimensions variable\nInstallation view, Artnaru Residency, 2025"
+      },
+      {
+        "src": "img1/034.jpg",
+        "caption": "벽 〈데덴찌 위〉, 〈데덴찌 아래〉, 110×158cm (2장 각 110×79cm)\n바닥 〈개구 제한; 5-뒤척이는 것만이 상상력〉, 종이, 목탄, 스테이플러, 흰 천, 광목천, 투명 젯소, 종이 박스, 가변 설치\n예술나루 레지던시, 2025년 전시전경",
+        "caption_en": "Wall: Dedenjji, Up and Dedenjji, Down, 110×158cm (2 sheets, 110×79cm each)\nFloor: Limited Opening; 5 – Only Tossing and Turning Is Imagination, paper, charcoal, staples, white cloth, cotton cloth, clear gesso, cardboard box, dimensions variable\nInstallation view, Artnaru Residency, 2025"
+      },
+      {
+        "src": "img1/035.jpg",
+        "caption": "〈개구 제한; 5-뒤척이는 것만이 상상력〉, 2025. 종이, 목탄, 스테이플러, 흰 천, 광목천, 투명 젯소, 종이 박스, 가변 설치\n예술나루 레지던시, 2025년 전시전경",
+        "caption_en": "Limited Opening; 5 – Only Tossing and Turning Is Imagination, 2025, paper, charcoal, staples, white cloth, cotton cloth, clear gesso, cardboard box, dimensions variable\nInstallation view, Artnaru Residency, 2025"
+      },
+      {
+        "src": "img1/036.jpg",
+        "caption": "〈개구 제한; 5-뒤척이는 것만이 상상력〉, 2025. 종이, 목탄, 스테이플러, 흰 천, 광목천, 투명 젯소, 종이 박스, 가변 설치\n예술나루 레지던시, 2025년 전시전경",
+        "caption_en": "Limited Opening; 5 – Only Tossing and Turning Is Imagination, 2025, paper, charcoal, staples, white cloth, cotton cloth, clear gesso, cardboard box, dimensions variable\nInstallation view, Artnaru Residency, 2025"
+      },
+      {
+        "src": "img1/037.jpg",
+        "caption": "〈개구 제한; 5-뒤척이는 것만이 상상력〉, 2025. 종이, 목탄, 스테이플러, 흰 천, 광목천, 투명 젯소, 종이 박스, 가변 설치\n예술나루 레지던시, 2025년 전시전경",
+        "caption_en": "Limited Opening; 5 – Only Tossing and Turning Is Imagination, 2025, paper, charcoal, staples, white cloth, cotton cloth, clear gesso, cardboard box, dimensions variable\nInstallation view, Artnaru Residency, 2025"
+      }
+    ]
+  },
+  {
+    "id": "butterfly-crow",
+    "title": "나비 다음 까마귀 다음",
+    "title_en": "After the Butterfly, After the Crow",
+    "year": 2025,
+    "type": "solo",
+    "venue": "스튜디오 126, 제주",
+    "venue_en": "Studio 126, Jeju",
+    "text": "소진된 여성들의 몸과 통증을 복기하고, 목탄 가루를 비비는 행위로 아픈 몸을 어루만진 기억을 되짚는다. 천을 땋아 만든 '금줄'은 탄생을 위한 액막이가 아닌 죽음에 다가가는 몸들을 위한 움직임이다.",
+    "text_en": "The exhibition recalls the bodies and pain of exhausted women, and retraces memories of caressing aching bodies through the act of rubbing charcoal dust. The geumjul made of braided cloth is not a charm to ward off misfortune at a birth, but a movement for bodies drawing near to death.",
+    "poster": "img1/038.jpg",
+    "images": [
+      {
+        "src": "img1/038.jpg",
+        "caption": "〈너의 옆구리를 찌르면 분수대가 튀어나왔다〉, 2025. 광목천에 목탄, 아사천, 오링, 가변 설치 (148×87cm)\n스튜디오 126, 2025년 전시 전경",
+        "caption_en": "When I Poked Your Side, a Fountain Burst Out, 2025, charcoal on cotton cloth, linen, O-rings, dimensions variable (148×87cm)\nInstallation view, Studio 126, 2025"
+      },
+      {
+        "src": "img1/039.jpg",
+        "caption": "〈칠성판 안기〉, 2025.\n다 쓴 스프레이통, 지점토, 종이 반창고, 아사천, 스테이플러, 코코넛 껍질, 리본, 반지, 캔꼭지, 가변설치\n스튜디오 126, 2025년 전시 전경",
+        "caption_en": "Embracing the Chilseongpan, 2025, empty spray cans, paper clay, paper surgical tape, linen, staples, coconut shell, ribbon, ring, can tabs, dimensions variable\nInstallation view, Studio 126, 2025"
+      },
+      {
+        "src": "img1/040.jpg",
+        "caption": "〈칠성판 안기〉, 2025.\n다 쓴 스프레이통, 지점토, 종이 반창고, 아사천, 스테이플러, 코코넛 껍질, 리본, 반지, 캔꼭지, 가변설치\n스튜디오 126, 2025년 전시 전경",
+        "caption_en": "Embracing the Chilseongpan, 2025, empty spray cans, paper clay, paper surgical tape, linen, staples, coconut shell, ribbon, ring, can tabs, dimensions variable\nInstallation view, Studio 126, 2025"
+      },
+      {
+        "src": "img1/041.jpg",
+        "caption": "〈칠성판 안기〉, 2025.\n다 쓴 스프레이통, 지점토, 종이 반창고, 아사천, 스테이플러, 코코넛 껍질, 리본, 반지, 캔꼭지, 가변설치\n스튜디오 126, 2025년 전시 전경",
+        "caption_en": "Embracing the Chilseongpan, 2025, empty spray cans, paper clay, paper surgical tape, linen, staples, coconut shell, ribbon, ring, can tabs, dimensions variable\nInstallation view, Studio 126, 2025"
+      },
+      {
+        "src": "img1/042.jpg",
+        "caption": "〈구멍 엮기〉, 2025. 아교물로 굳힌 광목천에 목탄, 안전핀, 가변설치\n스튜디오 126, 2025년 전시 전경",
+        "caption_en": "Weaving Holes, 2025, charcoal on cotton cloth stiffened with animal glue, safety pins, dimensions variable\nInstallation view, Studio 126, 2025"
+      },
+      {
+        "src": "img1/043.jpg",
+        "caption": "〈구멍 엮기〉, 2025. 아교물로 굳힌 광목천에 목탄, 안전핀, 가변설치\n스튜디오 126, 2025년 전시 전경",
+        "caption_en": "Weaving Holes, 2025, charcoal on cotton cloth stiffened with animal glue, safety pins, dimensions variable\nInstallation view, Studio 126, 2025"
+      },
+      {
+        "src": "img1/044.jpg",
+        "caption": "〈구멍 엮기〉, 2025. 아교물로 굳힌 광목천에 목탄, 안전핀, 가변설치\n스튜디오 126, 2025년 전시 전경",
+        "caption_en": "Weaving Holes, 2025, charcoal on cotton cloth stiffened with animal glue, safety pins, dimensions variable\nInstallation view, Studio 126, 2025"
+      },
+      {
+        "src": "img1/045.jpg",
+        "caption": "〈새의 부리를 가진 당신의 졸린 눈〉, 2025. MDF, 천, 파스텔, 목탄, 56×30cm\n〈숨구멍〉, 2025. PVC랩 껍질, 스테이플러, 전시장에 뚫린 구멍, 가변설치\n스튜디오 126, 2025년 전시 전경",
+        "caption_en": "Your Sleepy Eyes with a Bird's Beak, 2025, MDF, cloth, pastel, charcoal, 56×30cm\nBreathing Hole, 2025, PVC wrap casing, staples, a hole in the gallery wall, dimensions variable\nInstallation view, Studio 126, 2025"
+      },
+      {
+        "src": "img1/046.jpg",
+        "caption": "〈새의 부리를 가진 당신의 졸린 눈〉, 2025. MDF, 천, 파스텔, 목탄, 56×30cm\n〈숨구멍〉, 2025. PVC랩 껍질, 스테이플러, 전시장에 뚫린 구멍, 가변설치\n스튜디오 126, 2025년 전시 전경",
+        "caption_en": "Your Sleepy Eyes with a Bird's Beak, 2025, MDF, cloth, pastel, charcoal, 56×30cm\nBreathing Hole, 2025, PVC wrap casing, staples, a hole in the gallery wall, dimensions variable\nInstallation view, Studio 126, 2025"
+      },
+      {
+        "src": "img1/047.jpg",
+        "caption": "〈나비 다음 까마귀 다음〉, 2025. 단채널 비디오, 컬러, 무음, 2’ 9’’  스튜디오 126, 2025년 전경",
+        "caption_en": "After the Butterfly, After the Crow, 2025, single-channel video, color, silent, 2'9\"\nInstallation view, Studio 126, 2025"
+      }
+    ]
+  },
+  {
+    "id": "pinking-shears",
+    "title": "핑킹가위 증후군",
+    "title_en": "Pinking Shears Syndrome",
+    "year": 2025,
+    "type": "group",
+    "venue": "스플릿 플로어 프로젝트 _ground floor, 10의 n승 세운상가, 서울",
+    "venue_en": "Split Floor Project _ground floor, 10ⁿ Sewoon Sangga, Seoul",
+    "text": "습관처럼 모아 온 키링, 포장지, 끈 같은 ‘일상 사물’을 각자의 작품과 함께 나열하며 작업과 일상을 구분하지 않는 작가의 시선을 다뤘다. 전시장 자체를 화면으로 삼아 전시장 쇼윈도 유리창에 수성흑연으로 그린 〈하얀 드로잉〉을 설치했다.",
+    "text_en": "The exhibition laid out habitually collected \"everyday objects\"—keyrings, wrapping paper, string—alongside each artist's work, addressing a way of seeing that does not separate work from everyday life. Treating the gallery itself as a picture plane, White Drawing was drawn in water-soluble graphite on the gallery's shop window.",
+    "poster": "img1/048.jpg",
+    "images": [
+      {
+        "src": "img1/048.jpg",
+        "caption": "〈하얀 드로잉〉, 2025. 유리창에 수성흑연 드로잉, 가변설치\n10의 n승 세운상가, 2025년 전시 전경",
+        "caption_en": "White Drawing, 2025, water-soluble graphite drawing on window glass, dimensions variable\nInstallation view, 10ⁿ Sewoon Sangga, 2025"
+      },
+      {
+        "src": "img1/049.jpg",
+        "caption": "〈하얀 드로잉〉, 2025. 유리창에 수성흑연 드로잉, 가변설치\n10의 n승 세운상가, 2025년 전시 전경",
+        "caption_en": "White Drawing, 2025, water-soluble graphite drawing on window glass, dimensions variable\nInstallation view, 10ⁿ Sewoon Sangga, 2025"
+      },
+      {
+        "src": "img1/050.jpg",
+        "caption": "〈하얀 드로잉〉, 2025. 유리창에 수성흑연 드로잉, 가변설치\n10의 n승 세운상가, 2025년 전시 전경",
+        "caption_en": "White Drawing, 2025, water-soluble graphite drawing on window glass, dimensions variable\nInstallation view, 10ⁿ Sewoon Sangga, 2025"
+      },
+      {
+        "src": "img1/051.jpg",
+        "caption": "〈하얀 드로잉〉, 2025. 유리창에 수성흑연 드로잉, 가변설치\n10의 n승 세운상가, 2025년 전시 전경",
+        "caption_en": "White Drawing, 2025, water-soluble graphite drawing on window glass, dimensions variable\nInstallation view, 10ⁿ Sewoon Sangga, 2025"
+      },
+      {
+        "src": "img1/052.jpg",
+        "caption": "〈하얀 드로잉〉, 2025. 유리창에 수성흑연 드로잉, 가변설치\n10의 n승 세운상가, 2025년 전시 전경",
+        "caption_en": "White Drawing, 2025, water-soluble graphite drawing on window glass, dimensions variable\nInstallation view, 10ⁿ Sewoon Sangga, 2025"
+      }
+    ]
+  },
+  {
+    "id": "under-the-skin",
+    "title": "피부 아래 살기",
+    "title_en": "Living Under the Skin",
+    "year": 2025,
+    "type": "solo",
+    "venue": "아카이브스페이스 전시장, 서울",
+    "venue_en": "Archive Space, Seoul",
+    "text": "아픈 몸을 어루만진 경험을 바탕으로, 깎지 않고 덧붙여 만든 조각과 반복적인 드로잉을 통해 ‘아프지 않은 적이 없어 아픈 것인지 몰랐던’ 우리 모두의 아픈 몸에 대한 기억을 되짚고 증언한다.",
+    "text_en": "Based on the experience of caressing aching bodies, the exhibition retraces and bears witness to memories of the aching bodies of all of us—bodies that \"never knew they were in pain because they had never not been\"—through sculptures built up by adding rather than carving, and through repeated drawing.",
+    "poster": "img2/053.jpg",
+    "images": [
+      {
+        "src": "img2/053.jpg",
+        "caption": "〈발설하는 4시〉, 2024. 트레이싱지에 목탄, 가변설치 (1,470×46cm)\n〈쏟기 위한 컵〉, 2024. 캔버스에 목탄, 53×33cm\n아카이브스페이스 전시장, 2025년 전시 전경",
+        "caption_en": "Four O'Clock, Divulging, 2024, charcoal on tracing paper, dimensions variable (1,470×46cm)\nA Cup for Spilling, 2024, charcoal on canvas, 53×33cm\nInstallation view, Archive Space, 2025"
+      },
+      {
+        "src": "img2/054.jpg",
+        "caption": "〈발설하는 4시〉, 2024. 트레이싱지에 목탄, 가변설치 (1,470×46cm)\n〈쏟기 위한 컵〉, 2024. 캔버스에 목탄, 53×33cm\n아카이브스페이스 전시장, 2025년 전시 전경",
+        "caption_en": "Four O'Clock, Divulging, 2024, charcoal on tracing paper, dimensions variable (1,470×46cm)\nA Cup for Spilling, 2024, charcoal on canvas, 53×33cm\nInstallation view, Archive Space, 2025"
+      },
+      {
+        "src": "img2/056.jpg",
+        "caption": "〈속삭여도 되나요?〉, 2025. 옹기토에 수성흑연, 가변설치\n아카이브스페이스 전시장, 2025년 전시 전경",
+        "caption_en": "May I Whisper?, 2025, water-soluble graphite on onggi clay, dimensions variable\nInstallation view, Archive Space, 2025"
+      },
+      {
+        "src": "img2/057.jpg",
+        "caption": "〈내게 박힌 못이 반가워한다〉, 2024. 행거, 호일, 의료용 테이프, 시침핀, 가변설치 (2점 각 130×47cm)\n아카이브스페이스 전시장, 2025년 전시 전경",
+        "caption_en": "The Nail Stuck in Me Is Glad to See Me, 2024, clothes rack, foil, medical tape, pins, dimensions variable (130×47cm each, 2 pieces)\nInstallation view, Archive Space, 2025"
+      },
+      {
+        "src": "img2/058.jpg",
+        "caption": "〈내게 박힌 못이 반가워한다〉, 2024. 행거, 호일, 의료용 테이프, 시침핀, 가변설치 (2점 각 130×47cm)\n아카이브스페이스 전시장, 2025년 전시 전경",
+        "caption_en": "The Nail Stuck in Me Is Glad to See Me, 2024, clothes rack, foil, medical tape, pins, dimensions variable (130×47cm each, 2 pieces)\nInstallation view, Archive Space, 2025"
+      },
+      {
+        "src": "img2/064.jpg",
+        "caption": "위 〈우리의 마지막은 열정적일 수 없다〉, 2024. 행거, 박스, 호일, 지점토, 콧줄, 스테이플러, 가변설치(25×113cm)\n아래 왼쪽 〈실핏줄〉, 2024, 젤리 플라스틱 포장재, 지점토에 수성흑연, 2점 각 6×5×4cm\n오른쪽 〈깊지 않은 상처〉, 2024. 캔버스에 젯소, 연필, 7×7cm\n〈매달린 것들〉, 2024. 이케아 조립 설명서, 콘테, 액자, 2점 각 14×10cm\n아카이브스페이스 전시장, 2025년 전시 전경",
+        "caption_en": "Top: Our End Cannot Be Passionate, 2024, clothes rack, box, foil, paper clay, nasal tube, staples, dimensions variable (25×113cm)\nBottom left: Capillaries, 2024, jelly plastic packaging, water-soluble graphite on paper clay, 6×5×4cm each (2 pieces)\nBottom right: A Shallow Wound, 2024, gesso and pencil on canvas, 7×7cm\nHanging Things, 2024, IKEA assembly instructions, conté, frames, 14×10cm each (2 pieces)\nInstallation view, Archive Space, 2025"
+      },
+      {
+        "src": "img2/065.jpg",
+        "caption": "위 〈우리의 마지막은 열정적일 수 없다〉, 2024. 행거, 박스, 호일, 지점토, 콧줄, 스테이플러, 가변설치(25×113cm)\n아래 왼쪽 〈실핏줄〉, 2024, 젤리 플라스틱 포장재, 지점토에 수성흑연, 2점 각 6×5×4cm\n오른쪽 〈깊지 않은 상처〉, 2024. 캔버스에 젯소, 연필, 7×7cm\n〈매달린 것들〉, 2024. 이케아 조립 설명서, 콘테, 액자, 2점 각 14×10cm\n아카이브스페이스 전시장, 2025년 전시 전경",
+        "caption_en": "Top: Our End Cannot Be Passionate, 2024, clothes rack, box, foil, paper clay, nasal tube, staples, dimensions variable (25×113cm)\nBottom left: Capillaries, 2024, jelly plastic packaging, water-soluble graphite on paper clay, 6×5×4cm each (2 pieces)\nBottom right: A Shallow Wound, 2024, gesso and pencil on canvas, 7×7cm\nHanging Things, 2024, IKEA assembly instructions, conté, frames, 14×10cm each (2 pieces)\nInstallation view, Archive Space, 2025"
+      },
+      {
+        "src": "img2/066.jpg",
+        "caption": "위 〈우리의 마지막은 열정적일 수 없다〉, 2024. 행거, 박스, 호일, 지점토, 콧줄, 스테이플러, 가변설치(25×113cm)\n아래 왼쪽 〈실핏줄〉, 2024, 젤리 플라스틱 포장재, 지점토에 수성흑연, 2점 각 6×5×4cm\n오른쪽 〈깊지 않은 상처〉, 2024. 캔버스에 젯소, 연필, 7×7cm\n〈매달린 것들〉, 2024. 이케아 조립 설명서, 콘테, 액자, 2점 각 14×10cm\n아카이브스페이스 전시장, 2025년 전시 전경",
+        "caption_en": "Top: Our End Cannot Be Passionate, 2024, clothes rack, box, foil, paper clay, nasal tube, staples, dimensions variable (25×113cm)\nBottom left: Capillaries, 2024, jelly plastic packaging, water-soluble graphite on paper clay, 6×5×4cm each (2 pieces)\nBottom right: A Shallow Wound, 2024, gesso and pencil on canvas, 7×7cm\nHanging Things, 2024, IKEA assembly instructions, conté, frames, 14×10cm each (2 pieces)\nInstallation view, Archive Space, 2025"
+      }
+    ]
+  },
+  {
+    "id": "perennial",
+    "title": "Perennial Inspiration",
+    "title_en": "Perennial Inspiration",
+    "year": 2024,
+    "type": "group",
+    "venue": "부평아트센터 갤러리 꽃누리, 인천",
+    "venue_en": "Gallery Kkotnuri, Bupyeong Art Center, Incheon",
+    "text": "신체가 감각하는 순간을 목탄 드로잉으로 시각화했다. 순간의 감각이 머무는 신체와 공간을 '구멍'으로 개념화하고, 컵, 귀, 눈, 입 같은 신체 기관이나 신체와 접촉하는 사물을 통해 구멍의 이미지를 탐구했다.",
+    "text_en": "Moments sensed by the body were visualized as charcoal drawings. The body and space in which a momentary sensation lingers were conceptualized as \"holes,\" and the image of the hole was explored through bodily organs such as cups, ears, eyes and mouths, and through objects that touch the body.",
+    "poster": "img2/072.jpg",
+    "images": [
+      {
+        "src": "img2/072.jpg",
+        "caption": "왼쪽 벽 〈발설하는 4시〉, 2024. 트레이싱지에 목탄, 가변설치(총 1,470×46cm)\n오른쪽 벽 〈구멍 1~31〉, 2024. 갱지에 목탄, 가변설치(26점 각 78×55cm)\n부평아트센터 갤러리 꽃누리, 2024년 전시 전경",
+        "caption_en": "Left wall: Four O'Clock, Divulging, 2024, charcoal on tracing paper, dimensions variable (1,470×46cm overall)\nRight wall: Holes 1–31, 2024, charcoal on newsprint, dimensions variable (26 pieces, 78×55cm each)\nInstallation view, Gallery Kkotnuri, Bupyeong Art Center, 2024"
+      },
+      {
+        "src": "img2/073.jpg",
+        "caption": "〈발설하는 4시〉, 2024. 트레이싱지에 목탄, 가변설치(총 1,470×46cm)\n부평아트센터 갤러리 꽃누리, 2024년 전시 전경",
+        "caption_en": "Four O'Clock, Divulging, 2024, charcoal on tracing paper, dimensions variable (1,470×46cm overall)\nInstallation view, Gallery Kkotnuri, Bupyeong Art Center, 2024"
+      },
+      {
+        "src": "img2/074.jpg",
+        "caption": "〈발설하는 4시〉, 2024. 트레이싱지에 목탄, 가변설치(총 1,470×46cm)\n부평아트센터 갤러리 꽃누리, 2024년 전시 전경",
+        "caption_en": "Four O'Clock, Divulging, 2024, charcoal on tracing paper, dimensions variable (1,470×46cm overall)\nInstallation view, Gallery Kkotnuri, Bupyeong Art Center, 2024"
+      },
+      {
+        "src": "img2/075.jpg",
+        "caption": "〈발설하는 4시〉, 2024. 트레이싱지에 목탄, 가변설치(총 1,470×46cm)\n부평아트센터 갤러리 꽃누리, 2024년 전시 전경",
+        "caption_en": "Four O'Clock, Divulging, 2024, charcoal on tracing paper, dimensions variable (1,470×46cm overall)\nInstallation view, Gallery Kkotnuri, Bupyeong Art Center, 2024"
+      },
+      {
+        "src": "img2/076.jpg",
+        "caption": "〈구멍 1~31〉, 2024. 갱지에 목탄, 가변설치(26점 각 78×55cm)\n부평아트센터 갤러리 꽃누리, 2024년 전시 전경",
+        "caption_en": "Holes 1–31, 2024, charcoal on newsprint, dimensions variable (26 pieces, 78×55cm each)\nInstallation view, Gallery Kkotnuri, Bupyeong Art Center, 2024"
+      },
+      {
+        "src": "img2/077.jpg",
+        "caption": "〈구멍 1~31〉, 2024. 갱지에 목탄, 가변설치(26점 각 78×55cm)\n부평아트센터 갤러리 꽃누리, 2024년 전시 전경",
+        "caption_en": "Holes 1–31, 2024, charcoal on newsprint, dimensions variable (26 pieces, 78×55cm each)\nInstallation view, Gallery Kkotnuri, Bupyeong Art Center, 2024"
+      }
+    ]
+  }
+]

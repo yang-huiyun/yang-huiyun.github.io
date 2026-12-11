@@ -1,0 +1,101 @@
+{
+  "name": "양희윤",
+  "name_en": "Yang Huiyun",
+  "bio": "양희윤(b. 2000)은 사적인 신체의 통증이 타인과 공명하고 서로 다른 장소와 사람 사이를 이동할 수 있는 감각이 되기를 바라며 몸과 공간의 경계를 해체하는 작업을 한다. 목탄으로 문지르고 지우는 행위를 통해 통증의 순간을 붙잡고, 이미 사용되었거나 소유되었던 사물을 매개로 드로잉, 조각, 설치, 영상을 연결하며 공간을 배경이 아닌 작업을 변화시키는 요소로 다룬다.",
+  "bio_en": "Yang Huiyun (b. 2000) works to dissolve the boundary between body and space, hoping that private bodily pain can resonate with others and become a sensation that moves between different places and people. Through the act of rubbing and erasing with charcoal, she holds on to moments of pain, and through objects that have already been used or owned, she connects drawing, sculpture, installation and video, treating space not as a backdrop but as an element that transforms the work.",
+  "email": "huiyuny021@gmail.com",
+  "instagram": "yunhiywork",
+  "cover": "img1/001.jpg",
+  "cv": [
+    {
+      "heading": "학력",
+      "heading_en": "Education",
+      "items": [
+        {
+          "year": "2026",
+          "text": "성균관대학교 일반대학원 미술학과 졸업",
+          "text_en": "M.F.A., Department of Fine Art, Graduate School, Sungkyunkwan University"
+        },
+        {
+          "year": "2023",
+          "text": "성균관대학교 예술대학 미술학과 졸업",
+          "text_en": "B.F.A., Department of Fine Art, College of Art, Sungkyunkwan University"
+        }
+      ]
+    },
+    {
+      "heading": "개인전",
+      "heading_en": "Solo Exhibitions",
+      "items": [
+        {
+          "year": "2025",
+          "text": "《나비 다음 까마귀 다음》, 스튜디오 126, 제주도",
+          "text_en": "After the Butterfly, After the Crow, Studio 126, Jeju"
+        },
+        {
+          "year": "2025",
+          "text": "《피부 아래 살기》, 아카이브스페이스 전시장, 서울",
+          "text_en": "Living Under the Skin, Archive Space, Seoul"
+        }
+      ]
+    },
+    {
+      "heading": "단체전",
+      "heading_en": "Group Exhibitions",
+      "items": [
+        {
+          "year": "2026",
+          "text": "《비대칭 천사 The Asymmetrical Angel》, 은평청년예술발전소, 서울",
+          "text_en": "The Asymmetrical Angel, Eunpyeong Youth Art Center, Seoul"
+        },
+        {
+          "year": "2026",
+          "text": "《양서류 Amphibian》, 전시진행중 (E.I.P, Seoul), 서울",
+          "text_en": "Amphibian, Exhibition in Progress (E.I.P), Seoul"
+        },
+        {
+          "year": "2026",
+          "text": "《파라-포밍 Para-Forming》, YPC SPACE, 서울",
+          "text_en": "Para-Forming, YPC SPACE, Seoul"
+        },
+        {
+          "year": "2025",
+          "text": "《유기적 무의식의 교차점》, 예술나루 레지던시, 인천",
+          "text_en": "The Intersection of the Organic Unconscious, Artnaru Residency, Incheon"
+        },
+        {
+          "year": "2025",
+          "text": "《핑킹가위 증후군》 스플릿 플로어 프로젝트 _ground floor, 10의 n승 세운상가",
+          "text_en": "Pinking Shears Syndrome, Split Floor Project _ground floor, 10ⁿ Sewoon Sangga, Seoul"
+        },
+        {
+          "year": "2024",
+          "text": "《Perennial Inspiration》, 부평아트센터 갤러리 꽃누리, 인천",
+          "text_en": "Perennial Inspiration, Gallery Kkotnuri, Bupyeong Art Center, Incheon"
+        }
+      ]
+    },
+    {
+      "heading": "레지던시",
+      "heading_en": "Residency",
+      "items": [
+        {
+          "year": "2025",
+          "text": "예술나루레지던시, 인천, 대한민국",
+          "text_en": "Artnaru Residency, Incheon, Korea"
+        }
+      ]
+    },
+    {
+      "heading": "수상이력",
+      "heading_en": "Awards & Selections",
+      "items": [
+        {
+          "year": "2024",
+          "text": "부평영아티스트 7기 선정작가, 부평구문화재단, 인천",
+          "text_en": "Selected Artist, Bupyeong Young Artist 7th Cohort, Bupyeong Cultural Foundation, Incheon"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>양희윤 Yang Huiyun</title>
+<meta name="claude:search" content="An artist portfolio website with work, exhibitions, texts, photographs and about pages. Visitors filter works by medium and scroll through large installation images, with a Korean and English toggle. Plain white layout with a left menu, like a minimal artist homepage.">
+<meta name="description" content="양희윤 Yang Huiyun — 시각예술가 visual artist">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-head">
+  <a class="name" href="#/"><span data-ko="양희윤" data-en="Yang Huiyun">양희윤</span></a>
+  <nav class="menu">
+    <a href="#/work" data-nav="work"><span data-ko="작업" data-en="Work">작업</span></a>
+    <a href="#/exhibitions" data-nav="exhibitions"><span data-ko="전시" data-en="Exhibitions">전시</span></a>
+    <a href="#/texts" data-nav="texts"><span data-ko="글" data-en="Texts">글</span></a>
+    <a href="#/photographs" data-nav="photographs"><span data-ko="사진" data-en="Photographs">사진</span></a>
+    <a href="#/about" data-nav="about"><span data-ko="소개" data-en="About">소개</span></a>
+  </nav>
+  <div class="lang">
+    <button type="button" data-lang="ko">KO</button><span>/</span><button type="button" data-lang="en">EN</button>
+  </div>
+</header>
+<main id="app" aria-live="polite"></main>
+<div id="lightbox" hidden><img alt=""><p></p><button type="button" class="lb-close" aria-label="닫기">×</button></div>
+<script src="app.js"></script>
+</body>
+</html>
