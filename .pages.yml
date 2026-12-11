@@ -1,0 +1,271 @@
+# Pages CMS 관리 화면 설정 — 이 파일은 고치지 않아도 됩니다.
+media:
+  input: images
+  output: /images
+
+content:
+  - name: works
+    label: 작업
+    type: file
+    path: data/works.json
+    format: json
+    list:
+      collapsible:
+        summary: "{title} ({year})"
+    fields:
+      - name: id
+        label: 주소용 영문 이름
+        type: string
+        required: true
+        description: 영문 소문자와 하이픈만 (예 stomatitis). 한 번 정하면 바꾸지 않는 게 좋아요.
+      - name: title
+        label: 제목
+        type: string
+        required: true
+        description: 〈 〉 없이 제목만 적어요.
+      - name: title_en
+        label: 제목 (영문)
+        type: string
+      - name: year
+        label: 연도
+        type: number
+        required: true
+      - name: categories
+        label: 분류
+        type: select
+        options:
+          multiple: true
+          values:
+            - { value: drawing, label: 드로잉 }
+            - { value: sculpture, label: 조각 }
+            - { value: installation, label: 설치 }
+            - { value: video, label: 영상 }
+      - name: info
+        label: 재료 · 크기
+        type: text
+      - name: info_en
+        label: 재료 · 크기 (영문)
+        type: text
+      - name: text
+        label: 작품 설명
+        type: text
+        description: 문단 사이는 빈 줄 한 줄로 띄워요.
+      - name: text_en
+        label: 작품 설명 (영문)
+        type: text
+        description: 비워 두면 영문 화면에서도 한글 설명이 보여요.
+      - name: video
+        label: 영상 링크 (유튜브)
+        type: string
+      - name: images
+        label: 이미지
+        type: object
+        list:
+          collapsible: true
+        fields:
+          - name: src
+            label: 이미지
+            type: image
+          - name: caption
+            label: 캡션
+            type: text
+          - name: caption_en
+            label: 캡션 (영문)
+            type: text
+      - name: exhibitions
+        label: 출품한 전시 (전시의 주소용 영문 이름)
+        type: string
+        list: true
+
+  - name: exhibitions
+    label: 전시
+    type: file
+    path: data/exhibitions.json
+    format: json
+    list:
+      collapsible:
+        summary: "{title} ({year})"
+    fields:
+      - name: id
+        label: 주소용 영문 이름
+        type: string
+        required: true
+        description: 영문 소문자와 하이픈만 (예 amphibian)
+      - name: title
+        label: 전시 제목
+        type: string
+        required: true
+        description: 《 》 없이 제목만 적어요.
+      - name: title_en
+        label: 전시 제목 (영문)
+        type: string
+      - name: year
+        label: 연도
+        type: number
+        required: true
+      - name: type
+        label: 구분
+        type: select
+        options:
+          values:
+            - { value: solo, label: 개인전 }
+            - { value: group, label: 단체전 }
+      - name: venue
+        label: 장소
+        type: string
+      - name: venue_en
+        label: 장소 (영문)
+        type: string
+      - name: text
+        label: 전시 소개
+        type: text
+      - name: text_en
+        label: 전시 소개 (영문)
+        type: text
+      - name: poster
+        label: 포스터 (목록에 보이는 대표 이미지)
+        type: image
+      - name: images
+        label: 전시 전경
+        type: object
+        list:
+          collapsible: true
+        fields:
+          - name: src
+            label: 이미지
+            type: image
+          - name: caption
+            label: 캡션
+            type: text
+          - name: caption_en
+            label: 캡션 (영문)
+            type: text
+
+  - name: texts
+    label: 글
+    type: file
+    path: data/texts.json
+    format: json
+    list:
+      collapsible:
+        summary: "{title} ({year})"
+    fields:
+      - name: kind
+        label: 구분
+        type: select
+        options:
+          values:
+            - { value: note, label: 작가노트 }
+            - { value: text, label: 서문 · 글 }
+            - { value: review, label: 리뷰 }
+            - { value: press, label: 보도 }
+      - name: title
+        label: 제목
+        type: string
+        required: true
+      - name: title_en
+        label: 제목 (영문)
+        type: string
+      - name: author
+        label: 글쓴이
+        type: string
+      - name: source
+        label: 매체
+        type: string
+      - name: year
+        label: 연도
+        type: number
+      - name: url
+        label: 링크
+        type: string
+        description: 외부 글이면 주소를 넣어요. 작가노트는 비워 둬요.
+      - name: body
+        label: 본문 (작가노트)
+        type: text
+      - name: body_en
+        label: 본문 (영문)
+        type: text
+
+  - name: photos
+    label: 사진
+    type: file
+    path: data/photos.json
+    format: json
+    list:
+      collapsible:
+        summary: "{title} ({year})"
+    fields:
+      - name: src
+        label: 사진
+        type: image
+        required: true
+      - name: title
+        label: 제목
+        type: string
+      - name: title_en
+        label: 제목 (영문)
+        type: string
+      - name: year
+        label: 연도
+        type: number
+      - name: caption
+        label: 설명
+        type: text
+      - name: caption_en
+        label: 설명 (영문)
+        type: text
+
+  - name: site
+    label: 소개 · 이력
+    type: file
+    path: data/site.json
+    format: json
+    fields:
+      - name: name
+        label: 이름
+        type: string
+      - name: name_en
+        label: 이름 (영문)
+        type: string
+      - name: bio
+        label: 작가 소개
+        type: text
+      - name: bio_en
+        label: 작가 소개 (영문)
+        type: text
+      - name: email
+        label: 이메일
+        type: string
+      - name: instagram
+        label: 인스타그램 아이디
+        type: string
+      - name: cover
+        label: 대표 이미지
+        type: image
+      - name: cv
+        label: 이력
+        type: object
+        list:
+          collapsible:
+            summary: "{heading}"
+        fields:
+          - name: heading
+            label: 항목 (예 개인전)
+            type: string
+          - name: heading_en
+            label: 항목 (영문)
+            type: string
+          - name: items
+            label: 내용
+            type: object
+            list: true
+            fields:
+              - name: year
+                label: 연도
+                type: string
+              - name: text
+                label: 내용
+                type: string
+              - name: text_en
+                label: 내용 (영문)
+                type: string
