@@ -50,6 +50,9 @@
     var c = CATS.filter(function (x) { return x.id === id; })[0];
     return c ? T(c.ko, c.en) : id;
   }
+  function sec(ko, en, extra) {
+    return '<div class="sec"><h2>' + T(ko, en) + '</h2>' + (extra || '') + '</div>';
+  }
   function slugNote(n) { return 'note-' + n.year; }
   function ytEmbed(url) {
     var m = String(url || '').match(/(?:v=|youtu\.be\/|embed\/)([\w-]{6,})/);
@@ -90,10 +93,11 @@
       h += '<a href="#/work/' + c.id + (mode === 'flow' ? '/flow' : '') + '" class="' + (cat === c.id ? 'on' : '') + '">' + T(c.ko, c.en) + '</a>';
     });
     var b = cat ? base : '#/work/all';
-    h += '<span class="sep"></span>';
+    h += '<span class="bar">|</span>';
     h += '<a href="' + (cat ? base : '#/work') + '" class="' + (mode !== 'flow' ? 'on' : '') + '">' + T('목록', 'Index') + '</a>';
     h += '<a href="' + b + '/flow" class="' + (mode === 'flow' ? 'on' : '') + '">' + T('이어 보기', 'Scroll') + '</a>';
     h += '</div>';
+    h = sec('작업', 'Work', h);
 
     if (!list.length) return h + '<p class="empty">' + T('아직 작업이 없습니다.', 'No works yet.') + '</p>';
 
@@ -101,7 +105,7 @@
       h += '<div class="flow">' + list.map(function (w) {
         var ims = w.images || [];
         var video = w.video && ytEmbed(w.video);
-        return '<section class="flow-work"><h2><a href="#/w/' + esc(w.id) + '">' + esc(title(w)) + '</a><span class="y">' + esc(w.year) + '</span></h2>' +
+        return '<section class="flow-work"><h3><a href="#/w/' + esc(w.id) + '">' + esc(title(w)) + '</a><span class="y">' + esc(w.year) + '</span></h3>' +
           (video ? '<div class="video"><iframe src="' + video + '" allowfullscreen loading="lazy" title="' + esc(L(w, 'title')) + '"></iframe></div>' : '') +
           figs(video ? ims.slice(0, 1) : ims, L(w, 'title')) + '</section>';
       }).join('') + '</div>';
@@ -118,12 +122,14 @@
     var w = D.works.filter(function (x) { return x.id === id; })[0];
     if (!w) return notFound();
     var video = w.video && ytEmbed(w.video);
-    var cats = (w.categories || []).map(catName).join(', ');
+    var cats = (w.categories || []).map(function (c) {
+      return '<a href="#/work/' + esc(c) + '">' + esc(catName(c)) + '</a>';
+    }).join(', ');
     var h = '<article class="detail">';
     h += '<a class="back" href="javascript:history.back()">← ' + T('뒤로', 'Back') + '</a>';
     h += '<h1>' + esc(title(w)) + ', ' + esc(w.year) + '</h1>';
     h += '<p class="info">' + esc(L(w, 'info')) + '</p>';
-    h += '<p class="sub">' + esc(cats) + '</p>';
+    h += '<p class="sub">' + cats + '</p>';
     if (L(w, 'text')) h += '<div class="prose">' + paras(L(w, 'text')) + '</div>';
     if (video) h += '<div class="video"><iframe src="' + video + '" allowfullscreen title="' + esc(L(w, 'title')) + '"></iframe></div>';
     h += figs(w.images, L(w, 'title'));
@@ -138,15 +144,15 @@
 
   function viewExhibitions() {
     var h = '';
-    groupYears(D.exhibitions).forEach(function (g) {
-      h += '<div class="year-head">' + esc(g.year) + '</div><div class="grid poster">';
+    groupYears(D.exhibitions).forEach(function (g, i) {
+      h += '<div class="year-head' + (i ? '' : ' first') + '">' + esc(g.year) + '</div><div class="grid poster">';
       h += g.items.map(function (e) {
         var kind = e.type === 'solo' ? T('개인전', 'Solo') : T('단체전', 'Group');
         return card('#/e/' + e.id, e.poster, exTitle(e), esc(L(e, 'venue')) + ' · ' + kind);
       }).join('');
       h += '</div>';
     });
-    return h || '<p class="empty">' + T('아직 전시가 없습니다.', 'No exhibitions yet.') + '</p>';
+    return sec('전시', 'Exhibitions') + (h || '<p class="empty">' + T('아직 전시가 없습니다.', 'No exhibitions yet.') + '</p>');
   }
 
   function viewExhibition(id) {
@@ -170,11 +176,11 @@
   }
 
   function viewTexts() {
-    var h = '';
+    var h = '', n = 0;
     KINDS.forEach(function (k) {
       var items = byYear(D.texts.filter(function (t) { return t.kind === k.id; }));
       if (!items.length) return;
-      h += '<div class="year-head">' + T(k.ko, k.en) + '</div><ul class="tlist">';
+      h += '<div class="year-head' + (n++ ? '' : ' first') + '">' + T(k.ko, k.en) + '</div><ul class="tlist">';
       items.forEach(function (t) {
         var src = [t.author, t.source !== '작가노트' ? t.source : '', t.year].filter(Boolean).join(', ');
         var link = t.kind === 'note' || (!t.url && t.body)
@@ -184,7 +190,7 @@
       });
       h += '</ul>';
     });
-    return h || '<p class="empty">' + T('아직 글이 없습니다.', 'No texts yet.') + '</p>';
+    return sec('글', 'Texts') + (h || '<p class="empty">' + T('아직 글이 없습니다.', 'No texts yet.') + '</p>');
   }
 
   function viewNote(slug) {
@@ -201,8 +207,8 @@
 
   function viewPhotos() {
     var list = byYear(D.photos || []);
-    if (!list.length) return '<p class="empty">' + T('준비 중입니다.', 'Coming soon.') + '</p>';
-    return '<div class="flow">' + list.map(function (p) {
+    if (!list.length) return sec('사진', 'Photographs') + '<p class="empty">' + T('준비 중입니다.', 'Coming soon.') + '</p>';
+    return sec('사진', 'Photographs') + '<div class="flow">' + list.map(function (p) {
       var cap = [L(p, 'title'), p.year].filter(Boolean).join(', ');
       var extra = L(p, 'caption');
       return '<figure class="fig"><img loading="lazy" src="' + S(p.src) + '" alt="' + esc(L(p, 'title')) + '" data-cap="' + esc(cap) + '">' +
@@ -212,7 +218,7 @@
 
   function viewAbout() {
     var s = D.site;
-    var h = '<div class="about">';
+    var h = sec('소개', 'About') + '<div class="about">';
     h += '<div class="prose bio">' + paras(L(s, 'bio')) + '</div>';
     h += '<div class="cv">';
     (s.cv || []).forEach(function (sec) {
