@@ -143,16 +143,16 @@ content:
             label: 이름 (영문)
             type: string
       - name: text
-        label: 전시 소개
+        label: 전시 소개 (지금은 사이트에 표시되지 않아요)
         type: text
       - name: text_en
-        label: 전시 소개 (영문)
+        label: 전시 소개 (영문, 지금은 표시되지 않아요)
         type: text
       - name: poster
         label: 포스터 (목록에 보이는 대표 이미지)
         type: image
       - name: images
-        label: 전시 전경 (사이트에는 캡션 없이 사진만 보여요)
+        label: 전시 전경 (공식 촬영)
         type: object
         list:
           collapsible: true
@@ -160,12 +160,23 @@ content:
           - name: src
             label: 이미지
             type: image
-          - name: caption
-            label: 캡션
-            type: text
-          - name: caption_en
-            label: 캡션 (영문)
-            type: text
+
+      - name: snapshots
+        label: 다른 사진들 (지인·휴대폰 사진)
+        type: object
+        list:
+          collapsible: true
+        description: 공식 전경 아래에 작게 모여서 보여요. 사진마다 찍은 사람을 적어요.
+        fields:
+          - name: src
+            label: 사진
+            type: image
+          - name: credit
+            label: 찍은 사람
+            type: string
+          - name: credit_en
+            label: 찍은 사람 (영문)
+            type: string
 
   - name: texts
     label: 글
