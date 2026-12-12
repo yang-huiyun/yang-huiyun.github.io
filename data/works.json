@@ -5,7 +5,8 @@
     "title_en": "Frogs don't croak croak",
     "year": 2026,
     "categories": [
-      "drawing"
+      "drawing",
+      "installation"
     ],
     "info": "전시장 벽 위에 목탄, 가변설치",
     "info_en": "Charcoal on gallery wall, dimensions variable",
@@ -43,7 +44,8 @@
     "title_en": "What Wants to Know",
     "year": 2026,
     "categories": [
-      "drawing"
+      "drawing",
+      "installation"
     ],
     "info": "전시장 벽에 목탄, 가변설치",
     "info_en": "Charcoal on gallery wall, dimensions variable",
@@ -110,7 +112,7 @@
     "year": 2026,
     "categories": [
       "drawing",
-      "installation"
+      "sculpture"
     ],
     "info": "색지, 목탄, 낚싯바늘, 녹슨 못, 비즈 반지, 30×21cm",
     "info_en": "Colored paper, charcoal, fishhooks, rusty nails, beaded ring, 30×21cm",
@@ -133,7 +135,6 @@
     "title_en": "Stomatitis",
     "year": 2025,
     "categories": [
-      "drawing",
       "installation"
     ],
     "info": "종이에 목탄, 가변설치 (9장 각 102×72cm)",
@@ -410,13 +411,13 @@
     "images": [
       {
         "src": "/images/works1/045.jpg",
-        "caption": "〈새의 부리를 가진 당신의 졸린 눈〉, 2025. MDF, 천, 파스텔, 목탄, 56×30cm\n〈숨구멍〉, 2025. PVC랩 껍질, 스테이플러, 전시장에 뚫린 구멍, 가변설치\n스튜디오 126, 2025년 전시 전경",
-        "caption_en": "Your Sleepy Eyes with a Bird's Beak, 2025, MDF, cloth, pastel, charcoal, 56×30cm\nBreathing Hole, 2025, PVC wrap casing, staples, a hole in the gallery wall, dimensions variable\nInstallation view, Studio 126, 2025"
+        "caption": "〈숨구멍〉, 2025. PVC랩 껍질, 스테이플러, 전시장에 뚫린 구멍, 가변설치\n스튜디오 126, 2025년 전시 전경",
+        "caption_en": "Breathing Hole, 2025, PVC wrap casing, staples, a hole in the gallery wall, dimensions variable\nInstallation view, Studio 126, 2025"
       },
       {
         "src": "/images/works1/046.jpg",
-        "caption": "〈새의 부리를 가진 당신의 졸린 눈〉, 2025. MDF, 천, 파스텔, 목탄, 56×30cm\n〈숨구멍〉, 2025. PVC랩 껍질, 스테이플러, 전시장에 뚫린 구멍, 가변설치\n스튜디오 126, 2025년 전시 전경",
-        "caption_en": "Your Sleepy Eyes with a Bird's Beak, 2025, MDF, cloth, pastel, charcoal, 56×30cm\nBreathing Hole, 2025, PVC wrap casing, staples, a hole in the gallery wall, dimensions variable\nInstallation view, Studio 126, 2025"
+        "caption": "〈새의 부리를 가진 당신의 졸린 눈〉, 2025. MDF, 천, 파스텔, 목탄, 56×30cm",
+        "caption_en": "Your Sleepy Eyes with a Bird's Beak, 2025, MDF, cloth, pastel, charcoal, 56×30cm\n"
       }
     ],
     "exhibitions": [
