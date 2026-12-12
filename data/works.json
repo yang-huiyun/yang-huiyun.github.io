@@ -398,33 +398,6 @@
     ]
   },
   {
-    "id": "bird-beak",
-    "title": "새의 부리를 가진 당신의 졸린 눈 / 숨구멍",
-    "title_en": "Your Sleepy Eyes with a Bird's Beak / Breathing Hole",
-    "year": 2025,
-    "categories": [
-      "drawing",
-      "installation"
-    ],
-    "info": "MDF, 천, 파스텔, 목탄, 56×30cm / PVC랩 껍질, 스테이플러, 전시장에 뚫린 구멍, 가변설치",
-    "info_en": "MDF, cloth, pastel, charcoal, 56×30cm / PVC wrap casing, staples, a hole in the gallery wall, dimensions variable",
-    "images": [
-      {
-        "src": "/images/works1/045.jpg",
-        "caption": "〈숨구멍〉, 2025. PVC랩 껍질, 스테이플러, 전시장에 뚫린 구멍, 가변설치\n스튜디오 126, 2025년 전시 전경",
-        "caption_en": "Breathing Hole, 2025, PVC wrap casing, staples, a hole in the gallery wall, dimensions variable\nInstallation view, Studio 126, 2025"
-      },
-      {
-        "src": "/images/works1/046.jpg",
-        "caption": "〈새의 부리를 가진 당신의 졸린 눈〉, 2025. MDF, 천, 파스텔, 목탄, 56×30cm",
-        "caption_en": "Your Sleepy Eyes with a Bird's Beak, 2025, MDF, cloth, pastel, charcoal, 56×30cm\n"
-      }
-    ],
-    "exhibitions": [
-      "butterfly-crow"
-    ]
-  },
-  {
     "id": "butterfly-crow",
     "title": "나비 다음 까마귀 다음",
     "title_en": "After the Butterfly, After the Crow",
@@ -446,50 +419,6 @@
     ],
     "exhibitions": [
       "butterfly-crow"
-    ]
-  },
-  {
-    "id": "white-drawing",
-    "title": "하얀 드로잉",
-    "title_en": "White Drawing",
-    "year": 2025,
-    "categories": [
-      "drawing",
-      "installation"
-    ],
-    "info": "유리창에 수성흑연 드로잉, 가변설치",
-    "info_en": "Water-soluble graphite drawing on window glass, dimensions variable",
-    "text": "전시장 쇼윈도 유리창에 수성흑연으로 그린 드로잉 설치 작품으로, 유리라는 경계면 자체를 드로잉의 바탕으로 삼았다. 사물과 작품, 작업과 일상을 구분하지 않는 삶의 방식을 다룬 전시의 방향에 맞춰, 전시장 자체를 재료로 삼을 수 있는가에 대한 질문을 드로잉에 담았다. 유리창에 프레임을 그리면서 전시장을 하나의 화면으로 보았다.",
-    "text_en": "A drawing installation made with water-soluble graphite on the gallery's shop window, using the glass boundary itself as the ground of the drawing. In line with the exhibition's focus on a way of life that does not separate objects from artworks or work from everyday life, the drawing carries the question of whether the exhibition space itself can become material. By drawing a frame on the window, I saw the gallery as a single picture plane.",
-    "images": [
-      {
-        "src": "/images/works1/048.jpg",
-        "caption": "〈하얀 드로잉〉, 2025. 유리창에 수성흑연 드로잉, 가변설치\n10의 n승 세운상가, 2025년 전시 전경",
-        "caption_en": "White Drawing, 2025, water-soluble graphite drawing on window glass, dimensions variable\nInstallation view, 10ⁿ Sewoon Sangga, 2025"
-      },
-      {
-        "src": "/images/works1/049.jpg",
-        "caption": "〈하얀 드로잉〉, 2025. 유리창에 수성흑연 드로잉, 가변설치\n10의 n승 세운상가, 2025년 전시 전경",
-        "caption_en": "White Drawing, 2025, water-soluble graphite drawing on window glass, dimensions variable\nInstallation view, 10ⁿ Sewoon Sangga, 2025"
-      },
-      {
-        "src": "/images/works1/050.jpg",
-        "caption": "〈하얀 드로잉〉, 2025. 유리창에 수성흑연 드로잉, 가변설치\n10의 n승 세운상가, 2025년 전시 전경",
-        "caption_en": "White Drawing, 2025, water-soluble graphite drawing on window glass, dimensions variable\nInstallation view, 10ⁿ Sewoon Sangga, 2025"
-      },
-      {
-        "src": "/images/works1/051.jpg",
-        "caption": "〈하얀 드로잉〉, 2025. 유리창에 수성흑연 드로잉, 가변설치\n10의 n승 세운상가, 2025년 전시 전경",
-        "caption_en": "White Drawing, 2025, water-soluble graphite drawing on window glass, dimensions variable\nInstallation view, 10ⁿ Sewoon Sangga, 2025"
-      },
-      {
-        "src": "/images/works1/052.jpg",
-        "caption": "〈하얀 드로잉〉, 2025. 유리창에 수성흑연 드로잉, 가변설치\n10의 n승 세운상가, 2025년 전시 전경",
-        "caption_en": "White Drawing, 2025, water-soluble graphite drawing on window glass, dimensions variable\nInstallation view, 10ⁿ Sewoon Sangga, 2025"
-      }
-    ],
-    "exhibitions": [
-      "pinking-shears"
     ]
   },
   {
@@ -531,7 +460,12 @@
     "text_en": "A large charcoal drawing that depicts the pain and sensations of the body by linking the forms of bodily organs with surrounding objects. Installed differently in each space, at YPC SPACE it was hung along the ceiling and wall at the entrance so that visitors walked beneath it, and the drawing became part of the space.\n\nA large charcoal drawing made by moving the whole body along with its sensations, and installed differently depending on the space. At Archive Space it wrapped once around the room from ceiling to floor, creating a single room in which testimony about the aching body, and its memories and sensations, became the space itself.",
     "images": [
       {
-        "src": "/images/works1/015.jpg",
+        "src": "/images/works1/017.jpg",
+        "caption": "〈발설하는 4시〉, 2024. 트레이싱지에 목탄, 가변설치(총 1,470×46cm)\nYPC SPACE, 2026년 전시 전경",
+        "caption_en": "Four O'Clock, Divulging, 2024, charcoal on tracing paper, dimensions variable (1,470×46cm overall)\nInstallation view, YPC SPACE, 2026"
+      },
+      {
+        "src": "/images/works1/019.jpg",
         "caption": "〈발설하는 4시〉, 2024. 트레이싱지에 목탄, 가변설치(총 1,470×46cm)\nYPC SPACE, 2026년 전시 전경",
         "caption_en": "Four O'Clock, Divulging, 2024, charcoal on tracing paper, dimensions variable (1,470×46cm overall)\nInstallation view, YPC SPACE, 2026"
       },
@@ -541,17 +475,7 @@
         "caption_en": "Four O'Clock, Divulging, 2024, charcoal on tracing paper, dimensions variable (1,470×46cm overall)\nInstallation view, YPC SPACE, 2026"
       },
       {
-        "src": "/images/works1/017.jpg",
-        "caption": "〈발설하는 4시〉, 2024. 트레이싱지에 목탄, 가변설치(총 1,470×46cm)\nYPC SPACE, 2026년 전시 전경",
-        "caption_en": "Four O'Clock, Divulging, 2024, charcoal on tracing paper, dimensions variable (1,470×46cm overall)\nInstallation view, YPC SPACE, 2026"
-      },
-      {
         "src": "/images/works1/018.jpg",
-        "caption": "〈발설하는 4시〉, 2024. 트레이싱지에 목탄, 가변설치(총 1,470×46cm)\nYPC SPACE, 2026년 전시 전경",
-        "caption_en": "Four O'Clock, Divulging, 2024, charcoal on tracing paper, dimensions variable (1,470×46cm overall)\nInstallation view, YPC SPACE, 2026"
-      },
-      {
-        "src": "/images/works1/019.jpg",
         "caption": "〈발설하는 4시〉, 2024. 트레이싱지에 목탄, 가변설치(총 1,470×46cm)\nYPC SPACE, 2026년 전시 전경",
         "caption_en": "Four O'Clock, Divulging, 2024, charcoal on tracing paper, dimensions variable (1,470×46cm overall)\nInstallation view, YPC SPACE, 2026"
       },
@@ -574,11 +498,6 @@
         "src": "/images/works2/072.jpg",
         "caption": "왼쪽 벽 〈발설하는 4시〉, 2024. 트레이싱지에 목탄, 가변설치(총 1,470×46cm)\n오른쪽 벽 〈구멍 1~31〉, 2024. 갱지에 목탄, 가변설치(26점 각 78×55cm)\n부평아트센터 갤러리 꽃누리, 2024년 전시 전경",
         "caption_en": "Left wall: Four O'Clock, Divulging, 2024, charcoal on tracing paper, dimensions variable (1,470×46cm overall)\nRight wall: Holes 1–31, 2024, charcoal on newsprint, dimensions variable (26 pieces, 78×55cm each)\nInstallation view, Gallery Kkotnuri, Bupyeong Art Center, 2024"
-      },
-      {
-        "src": "/images/works2/073.jpg",
-        "caption": "〈발설하는 4시〉, 2024. 트레이싱지에 목탄, 가변설치(총 1,470×46cm)\n부평아트센터 갤러리 꽃누리, 2024년 전시 전경",
-        "caption_en": "Four O'Clock, Divulging, 2024, charcoal on tracing paper, dimensions variable (1,470×46cm overall)\nInstallation view, Gallery Kkotnuri, Bupyeong Art Center, 2024"
       },
       {
         "src": "/images/works2/074.jpg",
@@ -677,8 +596,7 @@
     "title_en": "Holes 1–31",
     "year": 2024,
     "categories": [
-      "drawing",
-      "installation"
+      "drawing"
     ],
     "info": "갱지에 목탄, 가변설치 (26점 각 78×55cm)",
     "info_en": "Charcoal on newsprint, dimensions variable (26 pieces, 78×55cm each)",
@@ -744,12 +662,12 @@
     "info_en": "Watercolor on paper clay, rusty nail, two white threads, broken thumbtack, 6×12×12cm",
     "images": [
       {
-        "src": "/images/works2/062.jpg",
+        "src": "/images/works2/063.jpg",
         "caption": "〈주름지고 마른 살을 파고들고 새치를 땋고 손톱을 세워 찌르기도 하는 (여자)〉, 2024. 지점토에 수채, 녹슨 못, 흰 실 두 가닥, 부서진 압정, 6×12×12cm",
         "caption_en": "(A Woman) Who Digs into Wrinkled, Dry Flesh, Braids Gray Hairs, and Sometimes Stabs with Raised Nails, 2024, watercolor on paper clay, rusty nail, two white threads, broken thumbtack, 6×12×12cm"
       },
       {
-        "src": "/images/works2/063.jpg",
+        "src": "/images/works2/062.jpg",
         "caption": "〈주름지고 마른 살을 파고들고 새치를 땋고 손톱을 세워 찌르기도 하는 (여자)〉, 2024. 지점토에 수채, 녹슨 못, 흰 실 두 가닥, 부서진 압정, 6×12×12cm",
         "caption_en": "(A Woman) Who Digs into Wrinkled, Dry Flesh, Braids Gray Hairs, and Sometimes Stabs with Raised Nails, 2024, watercolor on paper clay, rusty nail, two white threads, broken thumbtack, 6×12×12cm"
       }
