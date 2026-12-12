@@ -118,13 +118,25 @@
     var h = '<article class="split"><div class="side"><div class="side-in">';
     h += '<h1>' + eTitle(e) + '</h1>';
     h += '<p>' + [L(e, 'dates') || e.year, L(e, 'venue'), e.type === 'solo' ? T('개인전', 'Solo exhibition') : T('단체전', 'Group exhibition')].filter(Boolean).map(esc).join('<br>') + '</p>';
+    var snaps = (e.snapshots || []).filter(function (p) { return p && p.src; });
+    var groups = [], byName = {};
+    snaps.forEach(function (p) {
+      var k = (L(p, 'credit') || '').trim();
+      if (!byName[k]) { byName[k] = { name: k, items: [] }; groups.push(byName[k]); }
+      byName[k].items.push(p);
+    });
     var cr = (e.credits || []).filter(function (c) { return c && (c.name || c.name_en); });
     if (cr.length) {
       h += '<p class="credits">' + cr.map(function (c) {
         return esc(L(c, 'role')) + (L(c, 'role') ? ': ' : '') + esc(L(c, 'name'));
       }).join('<br>') + '</p>';
     }
-    if (L(e, 'text')) h += '<div class="prose">' + paras(L(e, 'text')) + '</div>';
+    var named = groups.map(function (g, gi) { return { g: g, gi: gi }; }).filter(function (x) { return x.g.name; });
+    if (named.length) {
+      h += '<p class="credits">' + named.map(function (x) {
+        return '<button type="button" class="jump" data-post="post-' + x.gi + '">' + esc(T('사진: ', 'Photo: ') + x.g.name) + ' ↓</button>';
+      }).join('<br>') + '</p>';
+    }
     if (works.length) {
       h += '<div class="exlist"><p class="m">' + T('출품작', 'Works') + '</p>' + works.map(function (w) {
         return '<p><a href="#/w/' + esc(w.id) + '">' + esc(workCap(w)) + '</a></p>';
@@ -134,6 +146,15 @@
     var ims = (e.images || []).slice();
     if (e.poster && !ims.some(function (i) { return i.src === e.poster; })) ims.unshift({ src: e.poster });
     h += plain(ims);
+    // photos taken by others: one swipeable set per photographer, like a post
+    groups.forEach(function (g, gi) {
+      var n = g.items.length;
+      h += '<div class="post" id="post-' + gi + '"><div class="post-track">' + g.items.map(function (p) {
+        return '<div class="post-slide"><img src="' + S(p.src) + '" alt="" data-cap="' + esc(g.name ? T('사진: ', 'Photo: ') + g.name : '') + '"></div>';
+      }).join('') + '</div>' +
+        (n > 1 ? '<button type="button" class="post-nav prev" aria-label="' + T('이전', 'Previous') + '">‹</button><button type="button" class="post-nav next" aria-label="' + T('다음', 'Next') + '">›</button>' : '') +
+        '<p class="post-cap">' + (g.name ? esc(T('사진: ', 'Photo: ') + g.name) : '') + (n > 1 ? '<span class="post-count">1 / ' + n + '</span>' : '') + '</p></div>';
+    });
     return h + '</div></article>';
   }
 
@@ -291,10 +312,43 @@
   });
   window.addEventListener('hashchange', function () { peek.hidden = true; });
 
+  /* ---------- swipeable photo sets ---------- */
+  app.addEventListener('click', function (e) {
+    var b = e.target.closest('.post-nav');
+    if (!b) return;
+    var t = b.parentNode.querySelector('.post-track');
+    t.scrollBy({ left: (b.classList.contains('next') ? 1 : -1) * t.clientWidth, behavior: 'smooth' });
+  });
+  app.addEventListener('scroll', function (e) {
+    var t = e.target;
+    if (!t.classList || !t.classList.contains('post-track')) return;
+    var c = t.parentNode.querySelector('.post-count');
+    if (!c) return;
+    var n = t.children.length, i = Math.round(t.scrollLeft / Math.max(1, t.clientWidth)) + 1;
+    c.textContent = Math.min(n, Math.max(1, i)) + ' / ' + n;
+  }, true);
+
+  // each set takes the shape of its first photo, like a post
+  app.addEventListener('load', function (e) {
+    var img = e.target;
+    if (!img.closest || !img.closest('.post-slide')) return;
+    var slide = img.closest('.post-slide');
+    if (slide !== slide.parentNode.firstElementChild || !img.naturalWidth) return;
+    var r = img.naturalWidth / img.naturalHeight;
+    slide.parentNode.style.aspectRatio = Math.max(0.8, Math.min(1.91, r)).toFixed(3);
+  }, true);
+
+  app.addEventListener('click', function (e) {
+    var j = e.target.closest('.jump');
+    if (!j) return;
+    var t = document.getElementById(j.getAttribute('data-post'));
+    if (t) t.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  });
+
   /* ---------- lightbox ---------- */
   var lb = document.getElementById('lightbox');
   app.addEventListener('click', function (e) {
-    var img = e.target.closest('.figs img, .photos img');
+    var img = e.target.closest('.figs img, .photos img, .post-slide img');
     if (!img) return;
     lb.querySelector('img').src = img.src;
     lb.querySelector('p').textContent = img.getAttribute('data-cap') || '';
