@@ -6,11 +6,7 @@
     "year": 2026,
     "type": "group",
     "venue": "은평청년예술발전소, 서울",
-    "venue_en": "Eunpyeong Youth Art Center, Seoul",
-    "text": "",
-    "text_en": "",
-    "poster": "",
-    "images": []
+    "venue_en": "Eunpyeong Youth Art Center, Seoul"
   },
   {
     "id": "amphibian",
@@ -31,12 +27,12 @@
       },
       {
         "src": "/images/works1/005.jpg",
-        "caption": "〈개구리는 개굴개굴 울지 않는다〉, 2026. 전시장 벽 위에 목탄, 가변설치\n전시진행중 (E.I.P Seoul), 2026년 전시 전경",
+        "caption": "양희윤, 〈개구리는 개굴개굴 울지 않는다〉, 2026. 전시장 벽 위에 목탄, 가변설치\n조윤영, <겉아가미>, 2026. 젤리제습제, 가변설치\n전시진행중 (E.I.P Seoul), 2026년 전시 전경",
         "caption_en": "Frogs don't croak croak, 2026, charcoal on gallery wall, dimensions variable\nInstallation view, Exhibition in Progress (E.I.P Seoul), 2026"
       },
       {
         "src": "/images/works1/006.jpg",
-        "caption": "〈개구리는 개굴개굴 울지 않는다〉, 2026. 전시장 벽 위에 목탄, 가변설치\n전시진행중 (E.I.P Seoul), 2026년 전시 전경",
+        "caption": "양희윤, 〈개구리는 개굴개굴 울지 않는다〉, 2026. 전시장 벽 위에 목탄, 가변설치\n조윤영, <겉아가미>, 2026. 젤리제습제, 가변설치\n전시진행중 (E.I.P Seoul), 2026년 전시 전경",
         "caption_en": "Frogs don't croak croak, 2026, charcoal on gallery wall, dimensions variable\nInstallation view, Exhibition in Progress (E.I.P Seoul), 2026"
       },
       {
