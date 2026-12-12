@@ -31,7 +31,7 @@ content:
         type: number
         required: true
       - name: categories
-        label: 분류
+        label: 분류 (지금은 사이트에 표시되지 않아요)
         type: select
         options:
           multiple: true
@@ -110,12 +110,38 @@ content:
           values:
             - { value: solo, label: 개인전 }
             - { value: group, label: 단체전 }
+      - name: dates
+        label: 기간
+        type: string
+        description: 예) 2026.3.5 – 3.29 (비워 두면 연도만 보여요)
+      - name: dates_en
+        label: 기간 (영문)
+        type: string
+        description: 예) Mar.5 – Mar.29, 2026
       - name: venue
         label: 장소
         type: string
       - name: venue_en
         label: 장소 (영문)
         type: string
+      - name: credits
+        label: 크레딧
+        type: object
+        list: true
+        description: 한 줄에 역할 하나씩. 예) 기획 / 사진 / 글 / 그래픽 디자인 / 후원
+        fields:
+          - name: role
+            label: 역할
+            type: string
+          - name: name
+            label: 이름
+            type: string
+          - name: role_en
+            label: 역할 (영문)
+            type: string
+          - name: name_en
+            label: 이름 (영문)
+            type: string
       - name: text
         label: 전시 소개
         type: text
@@ -126,7 +152,7 @@ content:
         label: 포스터 (목록에 보이는 대표 이미지)
         type: image
       - name: images
-        label: 전시 전경
+        label: 전시 전경 (사이트에는 캡션 없이 사진만 보여요)
         type: object
         list:
           collapsible: true
