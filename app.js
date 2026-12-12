@@ -102,42 +102,53 @@
     }).join('') + '</div>';
   }
 
+  function workCap(w) {
+    return [wTitle(w), w.year, L(w, 'info')].filter(Boolean).join(', ');
+  }
+  function plain(images) {
+    return '<div class="figs">' + (images || []).map(function (im) {
+      return '<figure><img loading="lazy" src="' + S(im.src) + '" alt=""></figure>';
+    }).join('') + '</div>';
+  }
+
   function viewExhibition(id) {
     var e = exById(id);
     if (!e) return notFound();
     var works = byYear((D.works || []).filter(function (w) { return (w.exhibitions || []).indexOf(id) > -1; }));
     var h = '<article class="split"><div class="side"><div class="side-in">';
     h += '<h1>' + eTitle(e) + '</h1>';
-    h += '<p class="m">' + esc(e.year) + '<br>' + esc(L(e, 'venue')) + '<br>' + (e.type === 'solo' ? T('개인전', 'Solo exhibition') : T('단체전', 'Group exhibition')) + '</p>';
+    h += '<p>' + [L(e, 'dates') || e.year, L(e, 'venue'), e.type === 'solo' ? T('개인전', 'Solo exhibition') : T('단체전', 'Group exhibition')].filter(Boolean).map(esc).join('<br>') + '</p>';
+    var cr = (e.credits || []).filter(function (c) { return c && (c.name || c.name_en); });
+    if (cr.length) {
+      h += '<p class="credits">' + cr.map(function (c) {
+        return esc(L(c, 'role')) + (L(c, 'role') ? ': ' : '') + esc(L(c, 'name'));
+      }).join('<br>') + '</p>';
+    }
     if (L(e, 'text')) h += '<div class="prose">' + paras(L(e, 'text')) + '</div>';
     if (works.length) {
-      h += '<p class="m list">' + T('작업', 'Works') + '<br>' + works.map(function (w) {
-        return '<a href="#/w/' + esc(w.id) + '">' + esc(wTitle(w)) + '</a>';
-      }).join('<br>') + '</p>';
+      h += '<div class="exlist"><p class="m">' + T('출품작', 'Works') + '</p>' + works.map(function (w) {
+        return '<p><a href="#/w/' + esc(w.id) + '">' + esc(workCap(w)) + '</a></p>';
+      }).join('') + '</div>';
     }
     h += '</div></div><div class="main">';
     var ims = (e.images || []).slice();
     if (e.poster && !ims.some(function (i) { return i.src === e.poster; })) ims.unshift({ src: e.poster });
-    h += ims.length ? figs(ims, L(e, 'title')) : '';
+    h += plain(ims);
     return h + '</div></article>';
   }
 
-  function viewWorks(cat) {
-    var list = (D.works || []).filter(function (w) { return !cat || (w.categories || []).indexOf(cat) > -1; });
-    var f = '<div class="filters"><a href="#/work" class="' + (!cat ? 'on' : '') + '">' + T('전체', 'All') + '</a>';
-    CATS.forEach(function (c) {
-      f += '<a href="#/work/' + c.id + '" class="' + (cat === c.id ? 'on' : '') + '">' + T(c.ko, c.en) + '</a>';
-    });
-    f += '</div>';
-    var h = f;
-    if (!list.length) return h + '<p class="empty">' + T('아직 작업이 없습니다.', 'No works yet.') + '</p>';
-    h += '<div class="index">';
+  function viewWorks() {
+    var list = D.works || [];
+    if (!list.length) return '<p class="empty">' + T('아직 작업이 없습니다.', 'No works yet.') + '</p>';
+    var h = '<div class="index">';
     groupYears(list).forEach(function (g) {
       h += '<div class="yr">' + esc(g.year) + '</div><ul>';
       g.items.forEach(function (w) {
         var im = w.images && w.images[0] ? w.images[0].src : '';
-        h += '<li><a href="#/w/' + esc(w.id) + '" data-img="' + S(im) + '"><span class="t">' + esc(wTitle(w)) + '</span>' +
-          '<span class="c">' + esc((w.categories || []).map(catName).join(', ')) + '</span></a></li>';
+        var ex = (w.exhibitions || []).map(exById).filter(Boolean).map(function (e) { return eTitle(e); }).join(', ');
+        var tag = w.video ? '<span class="tag">' + T('영상', 'Video') + '</span>' : '';
+        h += '<li><a href="#/w/' + esc(w.id) + '" data-img="' + S(im) + '"><span class="t">' + esc(wTitle(w)) + tag + '</span>' +
+          '<span class="c">' + ex + '</span></a></li>';
       });
       h += '</ul>';
     });
@@ -148,21 +159,29 @@
     var w = (D.works || []).filter(function (x) { return x.id === id; })[0];
     if (!w) return notFound();
     var video = w.video && ytEmbed(w.video);
+    var ex = (w.exhibitions || []).map(exById).filter(Boolean);
+    var inEx = {};
+    ex.forEach(function (e) { (e.images || []).forEach(function (i) { inEx[i.src] = e.id; }); if (e.poster) inEx[e.poster] = inEx[e.poster] || e.id; });
     var h = '<article class="split"><div class="side"><div class="side-in">';
     h += '<h1>' + esc(wTitle(w)) + '</h1>';
-    h += '<p class="m">' + esc(w.year) + (L(w, 'info') ? '<br>' + esc(L(w, 'info')).replace(/\n/g, '<br>') : '') + '</p>';
+    h += '<p>' + esc(w.year) + (L(w, 'info') ? '<br>' + esc(L(w, 'info')).replace(/\n/g, '<br>') : '') + '</p>';
     if (L(w, 'text')) h += '<div class="prose">' + paras(L(w, 'text')) + '</div>';
-    var cats = (w.categories || []).map(function (c) { return '<a href="#/work/' + esc(c) + '">' + esc(catName(c)) + '</a>'; }).join(', ');
-    if (cats) h += '<p class="m">' + cats + '</p>';
-    var ex = (w.exhibitions || []).map(exById).filter(Boolean);
-    if (ex.length) {
-      h += '<p class="m list">' + T('전시', 'Exhibited in') + '<br>' + ex.map(function (e) {
-        return '<a href="#/e/' + esc(e.id) + '">' + eTitle(e) + ', ' + esc(e.year) + '</a>';
-      }).join('<br>') + '</p>';
-    }
     h += '</div></div><div class="main">';
     if (video) h += '<div class="video"><iframe src="' + video + '" allowfullscreen title="' + esc(L(w, 'title')) + '"></iframe></div>';
-    h += figs(w.images, L(w, 'title'), w);
+    // the work's own photos that are not already part of an exhibition's views
+    var own = (w.images || []).filter(function (i) { return !inEx[i.src]; });
+    if (own.length) h += plain(own);
+    // one view per exhibition it was installed in
+    if (ex.length) {
+      h += '<div class="installs">' + ex.map(function (e) {
+        var pick = (w.images || []).filter(function (i) { return inEx[i.src] === e.id; })[0];
+        var src = pick ? pick.src : e.poster;
+        return '<a class="inst" href="#/e/' + esc(e.id) + '">' + (src ? '<img loading="lazy" src="' + S(src) + '" alt="">' : '') +
+          '<span>' + eTitle(e) + ', ' + esc(e.year) + ' →</span></a>';
+      }).join('') + '</div>';
+    } else if (!own.length && !video) {
+      h += '';
+    }
     return h + '</div></article>';
   }
 
@@ -235,7 +254,7 @@
     if (p === 'home') { html = viewHome(); nav = ''; }
     else if (p === 'exhibitions') html = viewExhibitions();
     else if (p === 'e') { html = viewExhibition(parts[1]); nav = 'exhibitions'; }
-    else if (p === 'work') html = viewWorks(parts[1] && parts[1] !== 'all' ? parts[1] : '');
+    else if (p === 'work') html = viewWorks();
     else if (p === 'w') { html = viewWork(parts[1]); nav = 'work'; }
     else if (p === 'texts') html = viewTexts();
     else if (p === 't') { html = viewNote(parts[1]); nav = 'texts'; }
