@@ -16,6 +16,28 @@
     "type": "group",
     "venue": "전시진행중 (E.I.P Seoul), 서울",
     "venue_en": "Exhibition in Progress (E.I.P Seoul), Seoul",
+    "credits": [
+      {
+        "role": "기획 및 글",
+        "name": "권하정"
+      },
+      {
+        "role": "참여 작가",
+        "name": "양희윤, 조윤영"
+      },
+      {
+        "role": "디자인",
+        "name": "신다빈"
+      },
+      {
+        "role": "촬영",
+        "name": "권예송"
+      },
+      {
+        "role": "사진",
+        "name": "권예송"
+      }
+    ],
     "text": "물과 뭍을 오가며 허파와 피부로 동시에 숨 쉬는 양서류처럼, 그림과 조각이 습기 찬 전시장에서 서로 밀착하고 훼손되며 함께 서식할 가능성을 실험한 2인전. '유일한 나의 것'으로 여겨지는 통증을 신체의 내부와 외부를 뒤섞는 방식으로 펼쳤다.",
     "text_en": "A two-person exhibition that tested the possibility of drawings and sculptures living together in a damp gallery—clinging to and damaging one another—like amphibians that move between water and land and breathe through both lungs and skin. Pain, often thought of as \"the only thing that is mine,\" was laid out in a way that mixes the inside and outside of the body.",
     "poster": "/images/works1/002.jpg",
@@ -41,14 +63,10 @@
         "caption_en": "Frogs don't croak croak, 2026, charcoal on gallery wall, dimensions variable\nInstallation view, Exhibition in Progress (E.I.P Seoul), 2026"
       },
       {
-        "src": "/images/DSC00746.jpg",
-        "caption": "〈개구리는 개굴개굴 울지 않는다〉, 2026. 전시장 벽 위에 목탄, 가변설치\n전시진행중 (E.I.P Seoul), 2026년 전시 전경",
-        "caption_en": "Frogs don't croak croak, 2026, charcoal on gallery wall, dimensions variable\nInstallation view, Exhibition in Progress (E.I.P Seoul), 2026"
+        "src": "/images/DSC00778-2.jpg"
       },
       {
-        "src": "/images/DSC00734.jpg",
-        "caption": "〈개구리는 개굴개굴 울지 않는다〉, 2026. 전시장 벽 위에 목탄, 가변설치\n전시진행중 (E.I.P Seoul), 2026년 전시 전경",
-        "caption_en": "Frogs don't croak croak, 2026, charcoal on gallery wall, dimensions variable\nInstallation view, Exhibition in Progress (E.I.P Seoul), 2026"
+        "src": "/images/DSC00695-1.jpg"
       },
       {
         "src": "/images/DSC00548.jpg",
@@ -56,23 +74,28 @@
         "caption_en": "Frogs don't croak croak, 2026, charcoal on gallery wall, dimensions variable\nInstallation view, Exhibition in Progress (E.I.P Seoul), 2026"
       },
       {
+        "src": "/images/DSC00170.jpg"
+      },
+      {
         "src": "/images/DSC00066.jpg",
         "caption": "〈열린 13분〉, 〈열린 17분〉, 2024. 갱지에 목탄, 2점 각 60×42cm\n전시진행중 (E.I.P Seoul), 2026년 전시 전경",
         "caption_en": "Open 13 Minutes, Open 17 Minutes, 2024, charcoal on newsprint, 60×42cm each (2 pieces)\nInstallation view, Exhibition in Progress (E.I.P Seoul), 2026"
       },
       {
-        "src": "/images/DSC00170.jpg"
+        "src": "/images/DSC00734.jpg",
+        "caption": "〈개구리는 개굴개굴 울지 않는다〉, 2026. 전시장 벽 위에 목탄, 가변설치\n전시진행중 (E.I.P Seoul), 2026년 전시 전경",
+        "caption_en": "Frogs don't croak croak, 2026, charcoal on gallery wall, dimensions variable\nInstallation view, Exhibition in Progress (E.I.P Seoul), 2026"
       },
       {
         "src": "/images/DSC09909.jpg"
       },
       {
+        "src": "/images/DSC00204.jpg"
+      },
+      {
         "src": "/images/DSC00035.jpg",
         "caption": "〈검은 그녀의 것1〉, 2025. 종이에 목탄, 50×36cm\n전시진행중 (E.I.P Seoul), 2026년 전시 전경",
         "caption_en": "Hers, in Black 1, 2025, charcoal on paper, 50×36cm\nInstallation view, Exhibition in Progress (E.I.P Seoul), 2026"
-      },
-      {
-        "src": "/images/DSC00150.jpg"
       },
       {
         "src": "/images/DSC00051.jpg"
@@ -82,12 +105,6 @@
       },
       {
         "src": "/images/DSC09906.jpg"
-      },
-      {
-        "src": "/images/DSC00778-2.jpg"
-      },
-      {
-        "src": "/images/DSC00695-1.jpg"
       }
     ]
   },
