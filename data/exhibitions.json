@@ -116,9 +116,6 @@
     "poster": "/images/DSC09940-1.jpg",
     "images": [
       {
-        "src": "/images/DSC09940.jpg"
-      },
-      {
         "src": "/images/DSC00156-2-1.jpg"
       },
       {
@@ -227,13 +224,8 @@
     "type": "group",
     "venue": "예술나루 레지던시, 인천",
     "venue_en": "Artnaru Residency, Incheon",
+    "poster": "/images/DSC04008-2.jpg",
     "images": [
-      {
-        "src": "/images/DSC04008-1.jpg"
-      },
-      {
-        "src": "/images/DSC04008.jpg"
-      },
       {
         "src": "/images/works1/025.jpg"
       },
@@ -291,9 +283,6 @@
     "venue_en": "Studio 126, Jeju",
     "poster": "/images/works1/038.jpg",
     "images": [
-      {
-        "src": "/images/works1/038.jpg"
-      },
       {
         "src": "/images/works1/039.jpg"
       },
