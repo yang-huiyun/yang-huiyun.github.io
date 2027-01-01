@@ -202,3 +202,5 @@ figcaption { margin-top: 6px; font-size: 11.5px; color: var(--mute); white-space
 .plus .v { transition: transform .3s; transform-origin: 12px 12px; }
 .more-toggle[aria-expanded="true"] .plus .v { transform: scaleY(0); }
 @media (max-width: 700px) { .flowset.more { margin-top: 36px; } .more-wrap { margin-top: 32px; } }
+
+.flowset[hidden], [hidden] { display: none !important; }
