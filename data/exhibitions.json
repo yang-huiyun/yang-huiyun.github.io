@@ -104,40 +104,49 @@
     "type": "group",
     "venue": "YPC SPACE, 서울",
     "venue_en": "YPC SPACE, Seoul",
-    "poster": "/images/works1/015.jpg",
+    "poster": "/images/_DSF7521 복사.jpg",
     "images": [
       {
-        "src": "/images/works1/015.jpg"
+        "src": "/images/_DSF7525 복사-1.jpg"
       },
       {
-        "src": "/images/works1/016.jpg"
+        "src": "/images/_DSF7521 복사-1.jpg"
       },
       {
-        "src": "/images/works1/017.jpg"
+        "src": "/images/_DSF7542 복사.jpg"
       },
       {
-        "src": "/images/works1/013.jpg"
+        "src": "/images/_DSF7547 복사.jpg"
       },
       {
-        "src": "/images/works1/014.jpg"
+        "src": "/images/_DSF7555 복사.jpg"
       },
       {
-        "src": "/images/works1/018.jpg"
+        "src": "/images/_DSF7573 복사.jpg"
       },
       {
-        "src": "/images/works1/019.jpg"
+        "src": "/images/_DSF7564 복사.jpg"
       },
       {
-        "src": "/images/works1/020.jpg"
+        "src": "/images/_DSF7567 복사.jpg"
       },
       {
-        "src": "/images/works1/021.jpg"
+        "src": "/images/_DSF7563 복사.jpg"
       },
       {
-        "src": "/images/works1/022.jpg"
+        "src": "/images/_DSF7526 복사.jpg"
       },
       {
-        "src": "/images/works1/023.jpg"
+        "src": "/images/_DSF7498 복사.jpg"
+      },
+      {
+        "src": "/images/_DSF7471 복사.jpg"
+      },
+      {
+        "src": "/images/_DSF7475 복사.jpg"
+      },
+      {
+        "src": "/images/_DSF7468 복사.jpg"
       }
     ]
   },
