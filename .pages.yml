@@ -110,6 +110,10 @@ content:
           values:
             - { value: solo, label: 개인전 }
             - { value: group, label: 단체전 }
+      - name: preview
+        label: 먼저 보여줄 사진 수
+        type: number
+        description: 비워 두면 6장. 나머지는 눈 아이콘을 눌러야 보여요.
       - name: dates
         label: 기간
         type: string
