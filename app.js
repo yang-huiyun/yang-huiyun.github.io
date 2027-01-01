@@ -215,10 +215,19 @@
     if (v === 'small' || v === 's') return 's';
     return i === 0 ? 'l' : PATTERN[i % PATTERN.length];
   }
-  function sized(images) {
-    return '<div class="flowset">' + (images || []).filter(function (im) { return im && im.src; }).map(function (im, i) {
-      return '<figure><img loading="lazy" src="' + S(im.src) + '" alt=""></figure>';
-    }).join('') + '</div>';
+  var PREVIEW = 6;
+  var PLUS = '<svg class="plus" viewBox="0 0 24 24" aria-hidden="true"><path class="h" d="M5 12h14"/><path class="v" d="M12 5v14"/></svg>';
+  function sized(images, first) {
+    var list = (images || []).filter(function (im) { return im && im.src; });
+    var n = Math.max(1, parseInt(first, 10) || PREVIEW);
+    var fig = function (im) { return '<figure><img loading="lazy" src="' + S(im.src) + '" alt=""></figure>'; };
+    var h = '<div class="flowset">' + list.slice(0, n).map(fig).join('') + '</div>';
+    if (list.length > n) {
+      h += '<div class="flowset more" hidden>' + list.slice(n).map(fig).join('') + '</div>' +
+        '<div class="more-wrap"><button type="button" class="more-toggle" aria-expanded="false" title="' + T('사진 더 보기', 'More photos') + '">' +
+        PLUS + '</button></div>';
+    }
+    return h;
   }
   function years() {
     var ys = {};
@@ -275,7 +284,7 @@
       if (e.poster && !ims.some(function (i) { return i.src === e.poster; })) ims.unshift({ src: e.poster });
       h += '<section class="block" id="ex-' + esc(e.id) + '"><div class="block-head"><h2><button type="button" class="info-toggle" aria-expanded="false" title="' + T('정보 보기', 'Show info') + '">' + eTitle(e) + KEY + '</button></h2></div>' +
         '<div class="block-info" hidden>' + exInfo(e, groups) + '</div>' +
-        (ims.length ? sized(ims) : '') + (groups.length ? '<div class="posts">' + posts(groups) + '</div>' : '') + '</section>';
+        (ims.length ? sized(ims, e.preview) : '') + (groups.length ? '<div class="posts">' + posts(groups) + '</div>' : '') + '</section>';
     });
     loose.forEach(function (w) {
       var video = w.video && ytEmbed(w.video);
@@ -435,6 +444,17 @@
     var open = box.hidden;
     box.hidden = !open;
     b.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  app.addEventListener('click', function (e) {
+    var b = e.target.closest('.more-toggle');
+    if (!b) return;
+    var more = b.parentNode.previousElementSibling;
+    var open = more.hidden;
+    more.hidden = !open;
+    b.setAttribute('aria-expanded', open ? 'true' : 'false');
+    b.title = open ? T('사진 접기', 'Fewer photos') : T('사진 더 보기', 'More photos');
+    if (!open) b.closest('.block').scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
 
   /* ---------- lightbox ---------- */
