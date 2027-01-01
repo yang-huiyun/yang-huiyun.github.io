@@ -157,8 +157,10 @@ figcaption { margin-top: 6px; font-size: 11.5px; color: var(--mute); white-space
 .block { margin-bottom: 140px; }
 .block-head { display: flex; justify-content: center; align-items: baseline; gap: 14px; margin-bottom: 14px; }
 .block-head h2 { font-size: 14px; font-weight: 400; margin: 0; }
-.info-toggle { color: var(--mute); }
-.info-toggle:hover { color: var(--ink); }
+.info-toggle { color: var(--ink); display: inline-flex; align-items: center; gap: 8px; }
+.info-toggle .key { width: 20px; height: 10px; fill: none; stroke: var(--mute); stroke-width: 1.3; stroke-linecap: round; transition: transform .25s, stroke .2s; }
+.info-toggle:hover .key { stroke: var(--ink); }
+.info-toggle[aria-expanded="true"] .key { stroke: var(--ink); transform: rotate(-90deg); }
 .block-info { max-width: 560px; margin: 0 auto 40px; text-align: center; color: var(--ink); }
 .block-info p { margin: 0 0 1em; }
 .block-info a { color: var(--ink); }

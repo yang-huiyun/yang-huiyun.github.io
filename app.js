@@ -259,6 +259,7 @@
     });
     return groups;
   }
+  var KEY = '<svg class="key" viewBox="0 0 24 12" aria-hidden="true"><circle cx="5" cy="6" r="3.6"/><path d="M8.6 6H22M17.5 6v3.2M20.5 6v2.4"/></svg>';
   function viewYear(y) {
     y = Number(y);
     var exs = (D.exhibitions || []).filter(function (e) { return Number(e.year) === y; });
@@ -272,16 +273,14 @@
       var groups = groupSnaps(e);
       var ims = (e.images || []).slice();
       if (e.poster && !ims.some(function (i) { return i.src === e.poster; })) ims.unshift({ src: e.poster });
-      h += '<section class="block" id="ex-' + esc(e.id) + '"><div class="block-head"><h2>' + eTitle(e) + '</h2>' +
-        '<button type="button" class="info-toggle" aria-expanded="false">' + T('정보', 'Info') + ' +</button></div>' +
+      h += '<section class="block" id="ex-' + esc(e.id) + '"><div class="block-head"><h2><button type="button" class="info-toggle" aria-expanded="false" title="' + T('정보 보기', 'Show info') + '">' + eTitle(e) + KEY + '</button></h2></div>' +
         '<div class="block-info" hidden>' + exInfo(e, groups) + '</div>' +
         (ims.length ? sized(ims) : '') + (groups.length ? '<div class="posts">' + posts(groups) + '</div>' : '') + '</section>';
     });
     loose.forEach(function (w) {
       var video = w.video && ytEmbed(w.video);
-      h += '<section class="block"><div class="block-head"><h2><a href="#/w/' + esc(w.id) + '">' + esc(wTitle(w)) + '</a></h2>' +
-        '<button type="button" class="info-toggle" aria-expanded="false">' + T('정보', 'Info') + ' +</button></div>' +
-        '<div class="block-info" hidden><p>' + esc(workCap(w)) + '</p>' + (L(w, 'text') ? paras(L(w, 'text')) : '') + '</div>' +
+      h += '<section class="block"><div class="block-head"><h2><button type="button" class="info-toggle" aria-expanded="false" title="' + T('정보 보기', 'Show info') + '">' + esc(wTitle(w)) + KEY + '</button></h2></div>' +
+        '<div class="block-info" hidden><p><a href="#/w/' + esc(w.id) + '">' + esc(workCap(w)) + '</a></p>' + (L(w, 'text') ? paras(L(w, 'text')) : '') + '</div>' +
         (video ? '<div class="flowset"><div class="video sz-l"><iframe src="' + video + '" allowfullscreen loading="lazy" title="' + esc(L(w, 'title')) + '"></iframe></div></div>' : '') +
         sized(w.images) + '</section>';
     });
@@ -436,7 +435,6 @@
     var open = box.hidden;
     box.hidden = !open;
     b.setAttribute('aria-expanded', open ? 'true' : 'false');
-    b.textContent = T('정보', 'Info') + (open ? ' −' : ' +');
   });
 
   /* ---------- lightbox ---------- */
