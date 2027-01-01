@@ -4,10 +4,22 @@
     "title": "비대칭 천사",
     "title_en": "The Asymmetrical Angel",
     "year": 2026,
-    "type": "group",
     "dates": "2026.12.3 - 12.13",
     "venue": "은평청년예술발전소, 서울",
     "venue_en": "Eunpyeong Youth Art Center, Seoul",
+    "credits": [
+      {
+        "role": "공동기획"
+      },
+      {
+        "role": "참여 작가",
+        "name": "양희윤, 위혜승"
+      },
+      {
+        "role": "사진",
+        "name": "이진영"
+      }
+    ],
     "images": [
       {
         "src": "/images/양희윤_귀로나는까마귀_38x68x48cm_플라스틱_석고붕대_석고점토_수성흑연_2026 (17)_2차.jpg"
@@ -19,7 +31,6 @@
     "title": "양서류",
     "title_en": "Amphibian",
     "year": 2026,
-    "type": "group",
     "venue": "전시진행중 (E.I.P Seoul), 서울",
     "venue_en": "Exhibition in Progress (E.I.P Seoul), Seoul",
     "credits": [
