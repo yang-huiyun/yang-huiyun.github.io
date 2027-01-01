@@ -187,3 +187,8 @@ figcaption { margin-top: 6px; font-size: 11.5px; color: var(--mute); white-space
 @media (max-width: 700px) {
   .menu .years { display: flex; flex-wrap: wrap; gap: 2px 14px; width: 100%; }
 }
+
+/* one size for every photo: each fits the same 3:2 box, so landscape fills the width and portrait keeps the same height */
+.flowset figure { width: 100%; display: flex; justify-content: center; }
+.flowset figure img { width: auto; height: auto; max-width: min(100%, 1040px); max-height: min(693px, 82vh); }
+@media (max-width: 700px) { .flowset figure img { max-width: 100%; max-height: 75vh; } }
