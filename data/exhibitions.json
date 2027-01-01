@@ -227,25 +227,24 @@
     "type": "group",
     "venue": "예술나루 레지던시, 인천",
     "venue_en": "Artnaru Residency, Incheon",
-    "poster": "/images/works1/024.jpg",
     "images": [
       {
-        "src": "/images/works1/024.jpg"
+        "src": "/images/DSC04008-1.jpg"
       },
       {
-        "src": "/images/works1/027.jpg"
+        "src": "/images/DSC04008.jpg"
       },
       {
         "src": "/images/works1/025.jpg"
       },
       {
-        "src": "/images/works1/026.jpg"
+        "src": "/images/DSC03958.jpg"
       },
       {
-        "src": "/images/works1/028.jpg"
+        "src": "/images/DSC03960.jpg"
       },
       {
-        "src": "/images/works1/029.jpg"
+        "src": "/images/20251120_181014.jpg"
       },
       {
         "src": "/images/works1/030.jpg"
@@ -254,10 +253,13 @@
         "src": "/images/works1/031.jpg"
       },
       {
-        "src": "/images/works1/032.jpg"
+        "src": "/images/DSC04004.jpg"
       },
       {
-        "src": "/images/works1/033.jpg"
+        "src": "/images/20251124_193209.jpg"
+      },
+      {
+        "src": "/images/works1/027.jpg"
       },
       {
         "src": "/images/works1/034.jpg"
@@ -270,6 +272,12 @@
       },
       {
         "src": "/images/works1/037.jpg"
+      },
+      {
+        "src": "/images/DSC03948.jpg"
+      },
+      {
+        "src": "/images/DSC03950.jpg"
       }
     ]
   },
