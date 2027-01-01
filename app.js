@@ -89,7 +89,7 @@
 
   function viewHome() {
     var s = D.site || {};
-    return '<section class="home">' + (s.cover ? '<a href="#/exhibitions"><img src="' + S(s.cover) + '" alt="' + esc(L(s, 'name')) + '"></a>' : '') + '</section>';
+    return '<section class="home">' + (s.cover ? '<a href="#/y/' + (years()[0] || '') + '"><img src="' + S(s.cover) + '" alt="' + esc(L(s, 'name')) + '"></a>' : '') + '</section>';
   }
 
   function viewExhibitions() {
@@ -206,6 +206,89 @@
     return h + '</div></article>';
   }
 
+  /* ---------- year pages ---------- */
+  var PATTERN = ['l', 'm', 's', 'm'];
+  function sizeOf(im, i) {
+    var v = String((im && im.size) || '').toLowerCase();
+    if (v === 'large' || v === 'l') return 'l';
+    if (v === 'medium' || v === 'm') return 'm';
+    if (v === 'small' || v === 's') return 's';
+    return i === 0 ? 'l' : PATTERN[i % PATTERN.length];
+  }
+  function sized(images) {
+    return '<div class="flowset">' + (images || []).filter(function (im) { return im && im.src; }).map(function (im, i) {
+      return '<figure class="sz-' + sizeOf(im, i) + '"><img loading="lazy" src="' + S(im.src) + '" alt=""></figure>';
+    }).join('') + '</div>';
+  }
+  function years() {
+    var ys = {};
+    (D.exhibitions || []).forEach(function (e) { if (e.year) ys[e.year] = 1; });
+    (D.works || []).forEach(function (w) { if (w.year) ys[w.year] = 1; });
+    return Object.keys(ys).map(Number).sort(function (a, b) { return b - a; });
+  }
+  function exInfo(e, groups) {
+    var works = byYear((D.works || []).filter(function (w) { return (w.exhibitions || []).indexOf(e.id) > -1; }));
+    var h = '<p>' + [L(e, 'dates'), L(e, 'venue'), e.type === 'solo' ? T('개인전', 'Solo exhibition') : T('단체전', 'Group exhibition')].filter(Boolean).map(esc).join('<br>') + '</p>';
+    var cr = (e.credits || []).filter(function (c) { return c && (c.name || c.name_en); });
+    if (cr.length) h += '<p>' + cr.map(function (c) { return esc(L(c, 'role')) + (L(c, 'role') ? ': ' : '') + esc(L(c, 'name')); }).join('<br>') + '</p>';
+    var named = groups.filter(function (g) { return g.name; });
+    if (named.length) h += '<p>' + named.map(function (g) {
+      return '<button type="button" class="jump" data-post="' + g.id + '">' + esc(T('사진: ', 'Photo: ') + g.name) + ' ↓</button>';
+    }).join('<br>') + '</p>';
+    if (works.length) h += '<p><span class="m">' + T('출품작', 'Works') + '</span><br>' + works.map(function (w) {
+      return '<a href="#/w/' + esc(w.id) + '">' + esc(workCap(w)) + '</a>';
+    }).join('<br>') + '</p>';
+    return h;
+  }
+  function posts(groups) {
+    return groups.map(function (g) {
+      var n = g.items.length;
+      return '<div class="post" id="' + g.id + '"><div class="post-track">' + g.items.map(function (p) {
+        return '<div class="post-slide"><img src="' + S(p.src) + '" alt="" data-cap="' + esc(g.name ? T('사진: ', 'Photo: ') + g.name : '') + '"></div>';
+      }).join('') + '</div>' +
+        (n > 1 ? '<button type="button" class="post-nav prev" aria-label="' + T('이전', 'Previous') + '">‹</button><button type="button" class="post-nav next" aria-label="' + T('다음', 'Next') + '">›</button>' : '') +
+        '<p class="post-cap">' + (g.name ? esc(T('사진: ', 'Photo: ') + g.name) : '') + (n > 1 ? '<span class="post-count">1 / ' + n + '</span>' : '') + '</p></div>';
+    }).join('');
+  }
+  function groupSnaps(e) {
+    var groups = [], by = {};
+    (e.snapshots || []).filter(function (p) { return p && p.src; }).forEach(function (p) {
+      var k = (L(p, 'credit') || '').trim();
+      if (!by[k]) { by[k] = { name: k, items: [], id: 'post-' + e.id + '-' + groups.length }; groups.push(by[k]); }
+      by[k].items.push(p);
+    });
+    return groups;
+  }
+  function viewYear(y) {
+    y = Number(y);
+    var exs = (D.exhibitions || []).filter(function (e) { return Number(e.year) === y; });
+    var exIds = {};
+    (D.exhibitions || []).forEach(function (e) { exIds[e.id] = 1; });
+    var loose = (D.works || []).filter(function (w) {
+      return Number(w.year) === y && !(w.exhibitions || []).some(function (id) { return exIds[id]; });
+    });
+    var h = '<div class="year"><h1 class="year-no">' + esc(y) + '</h1>';
+    exs.forEach(function (e) {
+      var groups = groupSnaps(e);
+      var ims = (e.images || []).slice();
+      if (e.poster && !ims.some(function (i) { return i.src === e.poster; })) ims.unshift({ src: e.poster });
+      h += '<section class="block" id="ex-' + esc(e.id) + '"><div class="block-head"><h2>' + eTitle(e) + '</h2>' +
+        '<button type="button" class="info-toggle" aria-expanded="false">' + T('정보', 'Info') + ' +</button></div>' +
+        '<div class="block-info" hidden>' + exInfo(e, groups) + '</div>' +
+        (ims.length ? sized(ims) : '') + (groups.length ? '<div class="posts">' + posts(groups) + '</div>' : '') + '</section>';
+    });
+    loose.forEach(function (w) {
+      var video = w.video && ytEmbed(w.video);
+      h += '<section class="block"><div class="block-head"><h2><a href="#/w/' + esc(w.id) + '">' + esc(wTitle(w)) + '</a></h2>' +
+        '<button type="button" class="info-toggle" aria-expanded="false">' + T('정보', 'Info') + ' +</button></div>' +
+        '<div class="block-info" hidden><p>' + esc(workCap(w)) + '</p>' + (L(w, 'text') ? paras(L(w, 'text')) : '') + '</div>' +
+        (video ? '<div class="flowset"><div class="video sz-l"><iframe src="' + video + '" allowfullscreen loading="lazy" title="' + esc(L(w, 'title')) + '"></iframe></div></div>' : '') +
+        sized(w.images) + '</section>';
+    });
+    if (!exs.length && !loose.length) h += '<p class="empty">' + T('아직 내용이 없습니다.', 'Nothing here yet.') + '</p>';
+    return h + '</div>';
+  }
+
   function viewTexts() {
     var h = '';
     KINDS.forEach(function (k) {
@@ -273,10 +356,11 @@
     var parts = (location.hash.replace(/^#\/?/, '') || 'home').split('/');
     var p = parts[0], html, nav = p;
     if (p === 'home') { html = viewHome(); nav = ''; }
+    else if (p === 'y') { html = viewYear(parts[1]); nav = 'y' + parts[1]; }
     else if (p === 'exhibitions') html = viewExhibitions();
-    else if (p === 'e') { html = viewExhibition(parts[1]); nav = 'exhibitions'; }
+    else if (p === 'e') { html = viewExhibition(parts[1]); var ee = exById(parts[1]); nav = ee ? 'y' + ee.year : ''; }
     else if (p === 'work') html = viewWorks();
-    else if (p === 'w') { html = viewWork(parts[1]); nav = 'work'; }
+    else if (p === 'w') { html = viewWork(parts[1]); var ww = (D.works || []).filter(function (x) { return x.id === parts[1]; })[0]; nav = ww ? 'y' + ww.year : ''; }
     else if (p === 'texts') html = viewTexts();
     else if (p === 't') { html = viewNote(parts[1]); nav = 'texts'; }
     else if (p === 'photographs') html = viewPhotos();
@@ -345,10 +429,20 @@
     if (t) t.scrollIntoView({ behavior: 'smooth', block: 'center' });
   });
 
+  app.addEventListener('click', function (e) {
+    var b = e.target.closest('.info-toggle');
+    if (!b) return;
+    var box = b.closest('.block').querySelector('.block-info');
+    var open = box.hidden;
+    box.hidden = !open;
+    b.setAttribute('aria-expanded', open ? 'true' : 'false');
+    b.textContent = T('정보', 'Info') + (open ? ' −' : ' +');
+  });
+
   /* ---------- lightbox ---------- */
   var lb = document.getElementById('lightbox');
   app.addEventListener('click', function (e) {
-    var img = e.target.closest('.figs img, .photos img, .post-slide img');
+    var img = e.target.closest('.figs img, .photos img, .post-slide img, .flowset img');
     if (!img) return;
     lb.querySelector('img').src = img.src;
     lb.querySelector('p').textContent = img.getAttribute('data-cap') || '';
@@ -367,6 +461,8 @@
   }
   Promise.all(['site', 'works', 'exhibitions', 'texts', 'photos'].map(get)).then(function (r) {
     D = { site: r[0] || {}, works: r[1] || [], exhibitions: r[2] || [], texts: r[3] || [], photos: r[4] || [] };
+    var ym = document.getElementById('years');
+    if (ym) ym.innerHTML = years().map(function (y) { return '<a href="#/y/' + y + '" data-nav="y' + y + '">' + y + '</a>'; }).join('');
     setLang(lang);
   }).catch(function () {
     app.innerHTML = '<p class="empty">데이터를 불러오지 못했습니다.</p>';
