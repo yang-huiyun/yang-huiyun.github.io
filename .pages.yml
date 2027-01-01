@@ -72,6 +72,15 @@ content:
           - name: caption_en
             label: 캡션 (영문)
             type: text
+          - name: size
+            label: 크기
+            type: select
+            description: 비워 두면 크게·보통·작게가 번갈아 나와요.
+            options:
+              values:
+                - { value: large, label: 크게 }
+                - { value: medium, label: 보통 }
+                - { value: small, label: 작게 }
       - name: exhibitions
         label: 출품한 전시 (전시의 주소용 영문 이름)
         type: string
@@ -160,6 +169,15 @@ content:
           - name: src
             label: 이미지
             type: image
+          - name: size
+            label: 크기
+            type: select
+            description: 비워 두면 크게·보통·작게가 번갈아 나와요.
+            options:
+              values:
+                - { value: large, label: 크게 }
+                - { value: medium, label: 보통 }
+                - { value: small, label: 작게 }
 
       - name: snapshots
         label: 다른 사진들 (지인·휴대폰 사진)
