@@ -108,8 +108,10 @@
         "name": "권예송"
       }
     ],
-    "poster": "/images/DSC09940-1.jpg",
     "images": [
+      {
+        "src": "/images/DSC09940-1.jpg"
+      },
       {
         "src": "/images/DSC00156-2-1.jpg"
       },
@@ -165,8 +167,10 @@
     "type": "group",
     "venue": "YPC SPACE, 서울",
     "venue_en": "YPC SPACE, Seoul",
-    "poster": "/images/_DSF7521 복사.jpg",
     "images": [
+      {
+        "src": "/images/_DSF7521 복사.jpg"
+      },
       {
         "src": "/images/_DSF7525 복사-1.jpg"
       },
@@ -219,8 +223,10 @@
     "type": "group",
     "venue": "예술나루 레지던시, 인천",
     "venue_en": "Artnaru Residency, Incheon",
-    "poster": "/images/DSC04008-2.jpg",
     "images": [
+      {
+        "src": "/images/DSC04008-2.jpg"
+      },
       {
         "src": "/images/works1/025.jpg",
         "caption": "〈개구 제한; 1-배고프면 약을 씹어먹는 아침〉, 2025. 나무 판넬, 종이, 목탄, 스티커, 알약 봉지, 안전핀, 갈대, 캔버스, 색지, 플라스틱 잠금장치, 커튼핀, 목탄 가루, 낙엽, 가변 설치",
@@ -286,8 +292,10 @@
     "type": "solo",
     "venue": "스튜디오 126, 제주",
     "venue_en": "Studio 126, Jeju",
-    "poster": "/images/works1/038.jpg",
     "images": [
+      {
+        "src": "/images/works1/038.jpg"
+      },
       {
         "src": "/images/works1/039.jpg"
       },

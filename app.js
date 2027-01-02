@@ -123,6 +123,7 @@
     if (!e) return notFound();
     var works = exWorks(e);
     var h = '<article class="split"><div class="side"><div class="side-in">';
+    if (e.poster) h += '<img class="ex-poster" src="' + S(e.poster) + '" alt="' + esc(T('포스터', 'Poster')) + '">';
     h += '<h1>' + eTitle(e) + '</h1>';
     h += '<p>' + [L(e, 'dates') || e.year, L(e, 'venue'), e.type === 'solo' ? T('개인전', 'Solo exhibition') : ''].filter(Boolean).map(esc).join('<br>') + '</p>';
     var snaps = (e.snapshots || []).filter(function (p) { return p && p.src; });
@@ -150,9 +151,7 @@
       }).join('') + '</div>';
     }
     h += '</div></div><div class="main">';
-    var ims = (e.images || []).slice();
-    if (e.poster && !ims.some(function (i) { return i.src === e.poster; })) ims.unshift({ src: e.poster });
-    h += plain(ims);
+    h += plain((e.images || []).slice());
     // photos taken by others: one swipeable set per photographer, like a post
     groups.forEach(function (g, gi) {
       var n = g.items.length;
@@ -188,27 +187,18 @@
     if (!w) return notFound();
     var video = w.video && ytEmbed(w.video);
     var ex = (w.exhibitions || []).map(exById).filter(Boolean);
-    var inEx = {};
-    ex.forEach(function (e) { (e.images || []).forEach(function (i) { inEx[i.src] = e.id; }); if (e.poster) inEx[e.poster] = inEx[e.poster] || e.id; });
     var h = '<article class="split"><div class="side"><div class="side-in">';
     h += '<h1>' + esc(wTitle(w)) + '</h1>';
     h += '<p>' + esc(w.year) + (L(w, 'info') ? '<br>' + esc(L(w, 'info')).replace(/\n/g, '<br>') : '') + '</p>';
     if (L(w, 'text')) h += '<div class="prose">' + paras(L(w, 'text')) + '</div>';
     h += '</div></div><div class="main">';
     if (video) h += '<div class="video"><iframe src="' + video + '" allowfullscreen title="' + esc(L(w, 'title')) + '"></iframe></div>';
-    // the work's own photos that are not already part of an exhibition's views
-    var own = (w.images || []).filter(function (i) { return !inEx[i.src]; });
-    if (own.length) h += plain(own);
-    // one view per exhibition it was installed in
+    if ((w.images || []).length) h += plain(w.images);
+    // exhibitions it was shown in: text links only
     if (ex.length) {
       h += '<div class="installs">' + ex.map(function (e) {
-        var pick = (w.images || []).filter(function (i) { return inEx[i.src] === e.id; })[0];
-        var src = pick ? pick.src : e.poster;
-        return '<a class="inst" href="#/e/' + esc(e.id) + '">' + (src ? '<img loading="lazy" src="' + S(src) + '" alt="">' : '') +
-          '<span>' + eTitle(e) + ', ' + esc(e.year) + ' →</span></a>';
+        return '<a class="inst" href="#/e/' + esc(e.id) + '"><span>' + eTitle(e) + ', ' + esc(e.year) + ' →</span></a>';
       }).join('') + '</div>';
-    } else if (!own.length && !video) {
-      h += '';
     }
     return h + '</div></article>';
   }
@@ -292,7 +282,6 @@
     exs.forEach(function (e) {
       var groups = groupSnaps(e);
       var ims = (e.images || []).slice();
-      if (e.poster && !ims.some(function (i) { return i.src === e.poster; })) ims.unshift({ src: e.poster });
       h += '<section class="block" id="ex-' + esc(e.id) + '"><div class="block-head"><h2><button type="button" class="info-toggle" aria-expanded="false" title="' + T('정보 보기', 'Show info') + '">' + eTitle(e) + KEY + '</button></h2></div>' +
         '<div class="block-info" hidden>' + exInfo(e, groups) + '</div>' +
         (ims.length ? sized(ims, e.preview) : '') + (groups.length ? '<div class="posts">' + posts(groups) + '</div>' : '') + '</section>';
