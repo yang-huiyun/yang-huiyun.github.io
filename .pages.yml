@@ -66,12 +66,6 @@ content:
           - name: src
             label: 이미지
             type: image
-          - name: caption
-            label: 캡션
-            type: text
-          - name: caption_en
-            label: 캡션 (영문)
-            type: text
       - name: exhibitions
         label: 출품한 전시 (전시의 주소용 영문 이름)
         type: string
@@ -128,6 +122,11 @@ content:
       - name: venue_en
         label: 장소 (영문)
         type: string
+      - name: works_order
+        label: 출품작 순서
+        type: string
+        list: true
+        description: 작업의 주소용 영문 이름을 보여줄 순서대로 적어요. 비워 두면 최근 작업부터 나와요.
       - name: credits
         label: 크레딧
         type: object
@@ -164,6 +163,14 @@ content:
           - name: src
             label: 이미지
             type: image
+          - name: caption
+            label: 캡션 (비워도 돼요)
+            type: text
+            description: 사진 아래 작게 보여요. 같은 작업 사진이 여러 장이면 마지막 사진에만 적어요.
+          - name: caption_en
+            label: 캡션 (영문)
+            type: text
+            description: 비워 두면 영문 화면에서 한글 캡션이 보여요.
 
       - name: snapshots
         label: 다른 사진들 (지인·휴대폰 사진)
