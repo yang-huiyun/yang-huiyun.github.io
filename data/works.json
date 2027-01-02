@@ -61,6 +61,21 @@
   },
   {
     "id": "The Asymmetrical Angel",
+    "title": "Pipe end, Coupling",
+    "year": 2026,
+    "info": "종이에 목탄, 빈티지 액자, 62x25cm",
+    "images": [
+      {
+        "src": "/images/양희윤_Pipe_end_Coupling_62x25cm_종이에목탄_빈티지액자_2026_ (2)_2차.jpg"
+      },
+      {
+        "src": "/images/양희윤_Pipe_end_Coupling_62x25cm_종이에목탄_빈티지액자_2026_ (11)_2차-1.jpg"
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "The Asymmetrical Angel",
     "title": "귀로 나는 까마귀",
     "title_en": "The Crow Is Coming",
     "year": 2026,
@@ -763,21 +778,6 @@
         "caption_en": "(A Woman) Who Digs into Wrinkled, Dry Flesh, Braids Gray Hairs, and Sometimes Stabs with Raised Nails, 2024, watercolor on paper clay, rusty nail, two white threads, broken thumbtack, 6×12×12cm"
       }
     ]
-  },
-  {
-    "id": "The Asymmetrical Angel",
-    "title": "Pipe end, Coupling",
-    "year": 2026,
-    "info": "종이에 목탄, 빈티지 액자, 62x25cm",
-    "images": [
-      {
-        "src": "/images/양희윤_Pipe_end_Coupling_62x25cm_종이에목탄_빈티지액자_2026_ (2)_2차.jpg"
-      },
-      {
-        "src": "/images/양희윤_Pipe_end_Coupling_62x25cm_종이에목탄_빈티지액자_2026_ (11)_2차-1.jpg"
-      }
-    ],
-    "categories": []
   },
   {
     "id": "our-end",
