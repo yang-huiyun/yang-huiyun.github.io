@@ -102,6 +102,13 @@
     }).join('') + '</div>';
   }
 
+  // works shown in an exhibition: the order written in the exhibition's 출품작 순서, then the rest by year
+  function exWorks(e) {
+    var ws = (D.works || []).filter(function (w) { return (w.exhibitions || []).indexOf(e.id) > -1; });
+    var order = (e.works_order || []).map(function (x) { return String(x || '').trim(); }).filter(Boolean);
+    var rank = function (w) { var i = order.indexOf(w.id); return i < 0 ? 1e6 : i; };
+    return ws.slice().sort(function (a, b) { return (rank(a) - rank(b)) || ((b.year || 0) - (a.year || 0)); });
+  }
   function workCap(w) {
     return [wTitle(w), w.year, L(w, 'info')].filter(Boolean).join(', ');
   }
@@ -114,7 +121,7 @@
   function viewExhibition(id) {
     var e = exById(id);
     if (!e) return notFound();
-    var works = byYear((D.works || []).filter(function (w) { return (w.exhibitions || []).indexOf(id) > -1; }));
+    var works = exWorks(e);
     var h = '<article class="split"><div class="side"><div class="side-in">';
     h += '<h1>' + eTitle(e) + '</h1>';
     h += '<p>' + [L(e, 'dates') || e.year, L(e, 'venue'), e.type === 'solo' ? T('개인전', 'Solo exhibition') : ''].filter(Boolean).map(esc).join('<br>') + '</p>';
@@ -220,7 +227,11 @@
   function sized(images, first) {
     var list = (images || []).filter(function (im) { return im && im.src; });
     var n = Math.max(1, parseInt(first, 10) || PREVIEW);
-    var fig = function (im) { return '<figure><img loading="lazy" src="' + S(im.src) + '" alt=""></figure>'; };
+    var fig = function (im) {
+      var cap = cleanCap(L(im, 'caption'));
+      return '<figure><img loading="lazy" src="' + S(im.src) + '" alt="" data-cap="' + esc(cap) + '">' +
+        (cap ? '<figcaption>' + esc(cap) + '</figcaption>' : '') + '</figure>';
+    };
     var h = '<div class="flowset">' + list.slice(0, n).map(fig).join('') + '</div>';
     if (list.length > n) {
       h += '<div class="flowset more" hidden>' + list.slice(n).map(fig).join('') + '</div>' +
@@ -236,7 +247,7 @@
     return Object.keys(ys).map(Number).sort(function (a, b) { return b - a; });
   }
   function exInfo(e, groups) {
-    var works = byYear((D.works || []).filter(function (w) { return (w.exhibitions || []).indexOf(e.id) > -1; }));
+    var works = exWorks(e);
     var h = '<p>' + [L(e, 'dates'), L(e, 'venue'), e.type === 'solo' ? T('개인전', 'Solo exhibition') : ''].filter(Boolean).map(esc).join('<br>') + '</p>';
     var cr = (e.credits || []).filter(function (c) { return c && (c.name || c.name_en); });
     if (cr.length) h += '<p>' + cr.map(function (c) { return esc(L(c, 'role')) + (L(c, 'role') ? ': ' : '') + esc(L(c, 'name')); }).join('<br>') + '</p>';
@@ -361,7 +372,9 @@
 
   /* ---------- router ---------- */
   function route() {
-    var parts = (location.hash.replace(/^#\/?/, '') || 'home').split('/');
+    var parts = (location.hash.replace(/^#\/?/, '') || 'home').split('/').map(function (x) {
+      try { return decodeURIComponent(x); } catch (err) { return x; }
+    });
     var p = parts[0], html, nav = p;
     if (p === 'home') { html = viewHome(); nav = ''; }
     else if (p === 'y') { html = viewYear(parts[1]); nav = 'y' + parts[1]; }

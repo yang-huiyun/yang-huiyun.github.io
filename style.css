@@ -204,3 +204,7 @@ figcaption { margin-top: 6px; font-size: 11.5px; color: var(--mute); white-space
 @media (max-width: 700px) { .flowset.more { margin-top: 36px; } .more-wrap { margin-top: 32px; } }
 
 .flowset[hidden], [hidden] { display: none !important; }
+
+/* captions under exhibition photos (small, Chang-style) */
+.flowset figure { display: table; }
+.flowset figcaption { display: table-caption; caption-side: bottom; margin-top: 6px; font-size: 11px; line-height: 1.5; color: var(--mute); white-space: pre-line; text-align: left; }

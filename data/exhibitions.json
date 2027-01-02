@@ -226,7 +226,9 @@
     "poster": "/images/DSC04008-2.jpg",
     "images": [
       {
-        "src": "/images/works1/025.jpg"
+        "src": "/images/works1/025.jpg",
+        "caption": "〈개구 제한; 1-배고프면 약을 씹어먹는 아침〉, 2025. 나무 판넬, 종이, 목탄, 스티커, 알약 봉지, 안전핀, 갈대, 캔버스, 색지, 플라스틱 잠금장치, 커튼핀, 목탄 가루, 낙엽, 가변 설치",
+        "caption_en": "Limited Opening; 1 – Mornings I Chew My Pills When Hungry, 2025, wood panel, paper, charcoal, stickers, pill packets, safety pins, reeds, canvas, colored paper, plastic latches, curtain pins, charcoal powder, fallen leaves, dimensions variable"
       },
       {
         "src": "/images/DSC03958.jpg"
@@ -241,7 +243,9 @@
         "src": "/images/works1/030.jpg"
       },
       {
-        "src": "/images/works1/031.jpg"
+        "src": "/images/works1/031.jpg",
+        "caption": "〈구내염〉, 2025. 종이에 목탄, 306×216cm (9장 각 102×72cm)",
+        "caption_en": "Stomatitis, 2025, charcoal on paper, 306×216cm (9 sheets, 102×72cm each)"
       },
       {
         "src": "/images/DSC04004.jpg"
@@ -250,10 +254,14 @@
         "src": "/images/20251124_193209.jpg"
       },
       {
-        "src": "/images/works1/027.jpg"
+        "src": "/images/works1/027.jpg",
+        "caption": "왼쪽  벽 〈데덴찌 위〉, 〈데덴찌 아래〉, 2025. 110×158cm (2장 각 110×79cm)\n오른쪽 벽 〈구내염〉, 2025. 종이에 목탄, 306×216cm (9장 각 102×72cm)",
+        "caption_en": "Left wall: Dedenjji, Up and Dedenjji, Down, 2025, 110×158cm (2 sheets, 110×79cm each)\nRight wall: Stomatitis, 2025, charcoal on paper, 306×216cm (9 sheets, 102×72cm each)"
       },
       {
-        "src": "/images/works1/034.jpg"
+        "src": "/images/works1/034.jpg",
+        "caption": "벽 〈데덴찌 위〉, 〈데덴찌 아래〉, 110×158cm (2장 각 110×79cm)\n바닥 〈개구 제한; 5-뒤척이는 것만이 상상력〉, 종이, 목탄, 스테이플러, 흰 천, 광목천, 투명 젯소, 종이 박스, 가변 설치",
+        "caption_en": "Wall: Dedenjji, Up and Dedenjji, Down, 110×158cm (2 sheets, 110×79cm each)\nFloor: Limited Opening; 5 – Only Tossing and Turning Is Imagination, paper, charcoal, staples, white cloth, cotton cloth, clear gesso, cardboard box, dimensions variable"
       },
       {
         "src": "/images/works1/035.jpg"
@@ -262,7 +270,9 @@
         "src": "/images/works1/036.jpg"
       },
       {
-        "src": "/images/works1/037.jpg"
+        "src": "/images/works1/037.jpg",
+        "caption": "〈개구 제한; 5-뒤척이는 것만이 상상력〉, 2025. 종이, 목탄, 스테이플러, 흰 천, 광목천, 투명 젯소, 종이 박스, 가변 설치",
+        "caption_en": "Limited Opening; 5 – Only Tossing and Turning Is Imagination, 2025, paper, charcoal, staples, white cloth, cotton cloth, clear gesso, cardboard box, dimensions variable"
       },
       {
         "src": "/images/DSC03948.jpg"
@@ -289,7 +299,9 @@
         "src": "/images/works1/040.jpg"
       },
       {
-        "src": "/images/works1/041.jpg"
+        "src": "/images/works1/041.jpg",
+        "caption": "〈칠성판 안기〉, 2025.\n다 쓴 스프레이통, 지점토, 종이 반창고, 아사천, 스테이플러, 코코넛 껍질, 리본, 반지, 캔꼭지, 가변설치",
+        "caption_en": "Embracing the Chilseongpan, 2025, empty spray cans, paper clay, paper surgical tape, linen, staples, coconut shell, ribbon, ring, can tabs, dimensions variable"
       },
       {
         "src": "/images/works1/042.jpg"
@@ -298,7 +310,9 @@
         "src": "/images/works1/043.jpg"
       },
       {
-        "src": "/images/works1/044.jpg"
+        "src": "/images/works1/044.jpg",
+        "caption": "〈구멍 엮기〉, 2025. 아교물로 굳힌 광목천에 목탄, 안전핀, 가변설치",
+        "caption_en": "Weaving Holes, 2025, charcoal on cotton cloth stiffened with animal glue, safety pins, dimensions variable"
       },
       {
         "src": "/images/works1/045.jpg"
@@ -307,7 +321,9 @@
         "src": "/images/works1/046.jpg"
       },
       {
-        "src": "/images/works1/047.jpg"
+        "src": "/images/works1/047.jpg",
+        "caption": "〈나비 다음 까마귀 다음〉, 2025. 단채널 비디오, 컬러, 무음, 2’ 9’’  스튜디오 126, 2025년 전경",
+        "caption_en": "After the Butterfly, After the Crow, 2025, single-channel video, color, silent, 2'9\""
       }
     ]
   },
@@ -371,16 +387,22 @@
         "src": "/images/works2/053.jpg"
       },
       {
-        "src": "/images/works2/054.jpg"
+        "src": "/images/works2/054.jpg",
+        "caption": "〈발설하는 4시〉, 2024. 트레이싱지에 목탄, 가변설치 (1,470×46cm)\n〈쏟기 위한 컵〉, 2024. 캔버스에 목탄, 53×33cm",
+        "caption_en": "Four O'Clock, Divulging, 2024, charcoal on tracing paper, dimensions variable (1,470×46cm)\nA Cup for Spilling, 2024, charcoal on canvas, 53×33cm"
       },
       {
-        "src": "/images/works2/056.jpg"
+        "src": "/images/works2/056.jpg",
+        "caption": "〈속삭여도 되나요?〉, 2025. 옹기토에 수성흑연, 가변설치",
+        "caption_en": "May I Whisper?, 2025, water-soluble graphite on onggi clay, dimensions variable"
       },
       {
         "src": "/images/works2/057.jpg"
       },
       {
-        "src": "/images/works2/058.jpg"
+        "src": "/images/works2/058.jpg",
+        "caption": "〈내게 박힌 못이 반가워한다〉, 2024. 행거, 호일, 의료용 테이프, 시침핀, 가변설치 (2점 각 130×47cm)",
+        "caption_en": "The Nail Stuck in Me Is Glad to See Me, 2024, clothes rack, foil, medical tape, pins, dimensions variable (130×47cm each, 2 pieces)"
       },
       {
         "src": "/images/works2/064.jpg"
@@ -389,7 +411,9 @@
         "src": "/images/works2/065.jpg"
       },
       {
-        "src": "/images/works2/066.jpg"
+        "src": "/images/works2/066.jpg",
+        "caption": "위 〈우리의 마지막은 열정적일 수 없다〉, 2024. 행거, 박스, 호일, 지점토, 콧줄, 스테이플러, 가변설치(25×113cm)\n아래 왼쪽 〈실핏줄〉, 2024, 젤리 플라스틱 포장재, 지점토에 수성흑연, 2점 각 6×5×4cm\n오른쪽 〈깊지 않은 상처〉, 2024. 캔버스에 젯소, 연필, 7×7cm\n〈매달린 것들〉, 2024. 이케아 조립 설명서, 콘테, 액자, 2점 각 14×10cm",
+        "caption_en": "Top: Our End Cannot Be Passionate, 2024, clothes rack, box, foil, paper clay, nasal tube, staples, dimensions variable (25×113cm)\nBottom left: Capillaries, 2024, jelly plastic packaging, water-soluble graphite on paper clay, 6×5×4cm each (2 pieces)\nBottom right: A Shallow Wound, 2024, gesso and pencil on canvas, 7×7cm\nHanging Things, 2024, IKEA assembly instructions, conté, frames, 14×10cm each (2 pieces)"
       }
     ]
   },
@@ -412,7 +436,9 @@
         "src": "/images/Sep 23 2024-부평영아티스트-024.jpg"
       },
       {
-        "src": "/images/works2/075.jpg"
+        "src": "/images/works2/075.jpg",
+        "caption": "〈발설하는 4시〉, 2024. 트레이싱지에 목탄, 가변설치(총 1,470×46cm)",
+        "caption_en": "Four O'Clock, Divulging, 2024, charcoal on tracing paper, dimensions variable (1,470×46cm overall)"
       },
       {
         "src": "/images/Sep 23 2024-부평영아티스트-026.jpg"
