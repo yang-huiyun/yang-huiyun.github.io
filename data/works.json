@@ -1,6 +1,6 @@
 [
   {
-    "id": "The Asymmetrical Angel",
+    "id": "shadows-gather",
     "title": "그림자가 모이면 글씨가 된다",
     "title_en": "Shadows gather, Become letters",
     "year": 2026,
@@ -32,7 +32,10 @@
         "src": "/images/양희윤_그림자가_모이면_글씨가_된다_가변설치_종이박스_종이_목탄_수성흑연_빈티지액자_스티커_부러진옷핀_2026 (12)_2차-1.jpg"
       }
     ],
-    "categories": []
+    "categories": [],
+    "exhibitions": [
+      "The Asymmetrical Angel"
+    ]
   },
   {
     "id": "The Asymmetrical Angel",
@@ -60,7 +63,7 @@
     "categories": []
   },
   {
-    "id": "The Asymmetrical Angel",
+    "id": "pipe-end-coupling",
     "title": "Pipe end, Coupling",
     "year": 2026,
     "info": "종이에 목탄, 빈티지 액자, 62x25cm",
@@ -72,10 +75,13 @@
         "src": "/images/양희윤_Pipe_end_Coupling_62x25cm_종이에목탄_빈티지액자_2026_ (11)_2차-1.jpg"
       }
     ],
-    "categories": []
+    "categories": [],
+    "exhibitions": [
+      "The Asymmetrical Angel"
+    ]
   },
   {
-    "id": "The Asymmetrical Angel",
+    "id": "the-crow-is-coming",
     "title": "귀로 나는 까마귀",
     "title_en": "The Crow Is Coming",
     "year": 2026,
@@ -107,7 +113,10 @@
         "src": "/images/양희윤_귀로나는까마귀_38x68x48cm_플라스틱_석고붕대_석고점토_수성흑연_2026 (24)_2차.jpg"
       }
     ],
-    "categories": []
+    "categories": [],
+    "exhibitions": [
+      "The Asymmetrical Angel"
+    ]
   },
   {
     "id": "frogs",
